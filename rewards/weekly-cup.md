@@ -5,6 +5,8 @@ The Weekly Cup ranks players by the **GP they gained this week** from races.
 * A new Cup starts every **Monday at 00:00 UTC**, and everyone starts at zero.
 * The Ranks tab shows the time left and the next rival to pass.
 
+<figure><img src="../.gitbook/assets/weekly-cup.jpg" alt="The Weekly Cup board" width="360"><figcaption><p>The Weekly Cup board, with your next rival at the top</p></figcaption></figure>
+
 ## Prizes
 
 | Rank | Prize |

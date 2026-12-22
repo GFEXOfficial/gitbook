@@ -1,4 +1,10 @@
 ---
+cover: .gitbook/assets/cover.jpg
+coverY: 0
+layout:
+  cover:
+    visible: true
+    size: full
 description: A free bike race game in Telegram, driven by live crypto prices.
 ---
 
@@ -11,6 +17,8 @@ Two live coin prices, such as BTC and ETH, set the width of the road. You guess 
 {% hint style="info" %}
 GAP PULSE uses free game points called **GP**. GP has no cash value, and there is nothing to deposit or withdraw. See [About GP](more/about-gp.md).
 {% endhint %}
+
+<figure><img src=".gitbook/assets/play-screen.jpg" alt="The Play tab in GAP PULSE" width="300"><figcaption><p>The Play tab: live gap, the race, and your WIDEN or NARROW call</p></figcaption></figure>
 
 ## Start playing
 

@@ -10,6 +10,8 @@
 Out of GP? You can always get more for free. See [Free GP](rewards/free-gp.md).
 {% endhint %}
 
+<figure><img src=".gitbook/assets/play-screen.jpg" alt="The Play tab" width="300"><figcaption><p>Pick a sprint time and GP amount, then tap WIDEN or NARROW</p></figcaption></figure>
+
 ## The four tabs
 
 | Tab | What it does |

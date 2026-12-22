@@ -2,6 +2,8 @@
 
 Buy and equip bikes in the **Cyber Garage** on the Rewards tab. Each bike has its own look and engine sound, and you can listen to it before you buy.
 
+<figure><img src="../.gitbook/assets/garage.jpg" alt="The Cyber Garage" width="300"><figcaption><p>The Cyber Garage on the Rewards tab</p></figcaption></figure>
+
 | Bike | Class | Price | Perks |
 | --- | --- | --- | --- |
 | Metro Scoot | Scooter | Free | Base 2.00x |
