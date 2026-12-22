@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: GAP PULSE
+  structure:
+    - type: space
+      key: space-guide
+      title: Player Guide
+      path: guide
+      default: true
+      content:
+        directory: ./
+        language: en
