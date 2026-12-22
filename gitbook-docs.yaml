@@ -4,9 +4,58 @@ site:
   structure:
     - type: space
       key: space-guide
-      title: Player Guide
-      path: guide
+      title: English
+      path: en
       default: true
       content:
-        directory: ./
+        directory: ./en
         language: en
+    - type: space
+      key: space-guide-ru
+      title: Русский
+      path: ru
+      content:
+        directory: ./ru
+        language: ru
+    - type: space
+      key: space-guide-id
+      title: Bahasa Indonesia
+      path: id
+      content:
+        directory: ./id
+        language: id
+    - type: space
+      key: space-guide-vi
+      title: Tiếng Việt
+      path: vi
+      content:
+        directory: ./vi
+        language: vi
+    - type: space
+      key: space-guide-es
+      title: Español
+      path: es
+      content:
+        directory: ./es
+        language: es
+    - type: space
+      key: space-guide-ja
+      title: 日本語
+      path: ja
+      content:
+        directory: ./ja
+        language: ja
+    - type: space
+      key: space-guide-tr
+      title: Türkçe
+      path: tr
+      content:
+        directory: ./tr
+        language: tr
+    - type: space
+      key: space-guide-zh
+      title: 简体中文
+      path: zh
+      content:
+        directory: ./zh
+        language: zh

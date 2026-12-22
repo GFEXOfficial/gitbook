@@ -1,0 +1,23 @@
+# Motos y el Cyber Garage
+
+Compra y equipa motos en **Cyber Garage**, dentro de la pestaña Premios. Cada moto tiene su propio aspecto y sonido de motor, y puedes escucharlo antes de comprarla.
+
+<figure><img src="../.gitbook/assets/garage.jpg" alt="El Cyber Garage" width="300"><figcaption><p>El Cyber Garage en la pestaña Premios</p></figcaption></figure>
+
+| Moto | Clase | Precio | Ventajas |
+| --- | --- | --- | --- |
+| Metro Scoot | Scooter | Gratis | Base 2.00x |
+| Iron Cruiser | Crucero | 5,000 GP | Reembolso +3%p |
+| Falcon GT | Sport turismo | 20,000 GP | Victoria +0.02x, Reembolso +3%p |
+| Rosso Twin | Superbike | 60,000 GP | Victoria +0.04x, Reembolso +4%p, Tope del bono de racha +10% |
+| Corsa Triple | Hyperbike | 150,000 GP | Victoria +0.05x, Reembolso +5%p, Tope del bono de racha +15% |
+
+* **Victoria:** GP extra en cada victoria, según tu entrada más baja de la racha ganadora actual.
+* **Reembolso:** un Reembolso por racha perdedora mayor.
+* **Tope del bono de racha:** un límite más alto para el Bono de racha.
+
+{% hint style="info" %}
+La velocidad que aparece durante una carrera (por ejemplo, 115 km/h en la scooter o 345 km/h en la hyperbike) es solo visual. Nunca cambia un resultado.
+{% endhint %}
+
+Los GP gastados en motos se eliminan del juego para siempre. Conservas cada moto que compras y puedes cambiar entre ellas en cualquier momento.

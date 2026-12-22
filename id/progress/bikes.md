@@ -1,0 +1,23 @@
+# Motor dan Cyber Garage
+
+Beli dan pakai motor di **Cyber Garage** pada tab Hadiah. Setiap motor punya tampilan dan suara mesin sendiri, dan kamu bisa mendengarkannya sebelum membeli.
+
+<figure><img src="../.gitbook/assets/garage.jpg" alt="Cyber Garage" width="300"><figcaption><p>Cyber Garage di tab Hadiah</p></figcaption></figure>
+
+| Motor | Kelas | Harga | Perk |
+| --- | --- | --- | --- |
+| Metro Scoot | Skuter | Gratis | Dasar 2.00x |
+| Iron Cruiser | Cruiser | 5,000 GP | Comeback +3%p |
+| Falcon GT | Sport touring | 20,000 GP | Menang +0.02x, Comeback +3%p |
+| Rosso Twin | Superbike | 60,000 GP | Menang +0.04x, Comeback +4%p, Batas Bonus Streak +10% |
+| Corsa Triple | Hyperbike | 150,000 GP | Menang +0.05x, Comeback +5%p, Batas Bonus Streak +15% |
+
+* **Menang:** tambahan GP di setiap kemenangan, berdasarkan jumlah GP terkecil yang kamu pakai dalam rangkaian menang saat ini.
+* **Comeback:** Rabat Comeback yang lebih besar.
+* **Batas Bonus Streak:** batas maksimal yang lebih tinggi untuk Bonus Streak.
+
+{% hint style="info" %}
+Kecepatan yang tampil saat balapan (misalnya 115 km/h di skuter, 345 km/h di hyperbike) hanya untuk tampilan. Kecepatan itu tidak pernah mengubah hasil.
+{% endhint %}
+
+GP yang dipakai untuk membeli motor dihapus dari game secara permanen. Kamu tetap memiliki setiap motor yang dibeli dan bisa menggantinya kapan saja.
