@@ -33,10 +33,13 @@ Los GP gastados en motos se eliminan del juego para siempre. Conservas cada moto
 | Sky Booster | Jetpack | Gana 10 carreras seguidas. Cuenta tu racha más larga de siempre. No se puede comprar |
 | Champion Gold | Superbike | Gana la [Copa Semanal](../rewards/weekly-cup.md). No se puede comprar |
 | Frost Runner | Moto de nieve | 3 fragmentos de hielo de las [misiones semanales](../rewards/quests-and-badges.md), o 40,000 GP |
+| Santa Sleigh | Trineo | 3,000 GP, hasta el 31 de diciembre de 2026 |
 
 Los vehículos especiales solo cambian el aspecto y el sonido. Usan las ventajas de la mejor moto de la tienda que tengas, así que no pierdes nada al usarlos.
 
 La Frost Runner es un vehículo de invierno. Se vende hasta el 31 de enero de 2027 (UTC), y nieva en la carrera mientras la usas. Cuando la tienes, es tuya para siempre.
+
+El Santa Sleigh es un especial navideño que se vende hasta el 31 de diciembre de 2026 (UTC). Dos renos tiran de él al son de los cascabeles, y nieva mientras lo usas. Cuando lo tienes, es tuyo para siempre.
 
 ## Álbum del garaje
 

@@ -33,10 +33,13 @@ GP spent on bikes is removed from the game for good. You keep every bike you buy
 | Sky Booster | Jetpack | Win 10 races in a row. Your longest streak ever counts. It cannot be bought |
 | Champion Gold | Superbike | Win the [Weekly Cup](../rewards/weekly-cup.md). It cannot be bought |
 | Frost Runner | Snowmobile | 3 Frost Shards from [weekly missions](../rewards/quests-and-badges.md), or 40,000 GP |
+| Santa Sleigh | Sleigh | 3,000 GP, until 31 December 2026 |
 
 Special rides are about looks and sound. They use the perks of the best shop bike you own, so you lose nothing by riding them.
 
 The Frost Runner is a winter ride. It is sold until 31 January 2027 (UTC), and snow falls in the race while you ride it. Once you own it, you keep it.
+
+The Santa Sleigh is a holiday special, sold until 31 December 2026 (UTC). Two reindeer pull it over the road with bells ringing, and snow falls while you ride. Once you own it, you keep it.
 
 ## Garage album
 

@@ -33,10 +33,13 @@ GP đã dùng để mua xe sẽ bị loại bỏ vĩnh viễn khỏi trò chơi.
 | Sky Booster | Jetpack | Thắng 10 cuộc đua liên tiếp. Tính theo chuỗi thắng dài nhất từ trước đến nay của bạn. Không thể mua |
 | Champion Gold | Superbike | Vô địch [Cúp Tuần](../rewards/weekly-cup.md). Không thể mua |
 | Frost Runner | Xe trượt tuyết | 3 Mảnh Băng từ [Nhiệm vụ tuần](../rewards/quests-and-badges.md), hoặc 40,000 GP |
+| Santa Sleigh | Xe trượt tuyết Noel | 3,000 GP, đến hết ngày 31 tháng 12 năm 2026 |
 
 Xe đặc biệt chỉ khác về diện mạo và âm thanh. Xe dùng ưu đãi của chiếc xe tốt nhất bạn đã mua trong cửa hàng, nên bạn không mất gì khi lái.
 
 Frost Runner là xe mùa đông. Xe được bán đến ngày 31 tháng 1 năm 2027 (UTC), và tuyết rơi trong cuộc đua khi bạn lái xe này. Khi đã có xe, bạn giữ xe mãi mãi.
+
+Santa Sleigh là xe đặc biệt dịp lễ, được bán đến hết ngày 31 tháng 12 năm 2026 (UTC). Hai chú tuần lộc kéo xe trong tiếng chuông, và tuyết rơi khi bạn lái. Khi đã có xe, bạn giữ xe mãi mãi.
 
 ## Bộ sưu tập trong Garage
 

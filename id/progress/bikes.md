@@ -33,10 +33,13 @@ GP yang dipakai untuk membeli motor dihapus dari game secara permanen. Kamu teta
 | Sky Booster | Jetpack | Menangkan 10 balapan beruntun. Rekor beruntun terpanjangmu yang dihitung. Tidak bisa dibeli |
 | Champion Gold | Superbike | Menangkan [Piala Mingguan](../rewards/weekly-cup.md). Tidak bisa dibeli |
 | Frost Runner | Mobil salju | 3 Pecahan Es dari [Misi Mingguan](../rewards/quests-and-badges.md), atau 40,000 GP |
+| Santa Sleigh | Kereta salju | 3,000 GP, hingga 31 Desember 2026 |
 
 Kendaraan spesial hanya berbeda tampilan dan suaranya. Kendaraan ini memakai perk motor toko terbaik yang kamu miliki, jadi kamu tidak kehilangan apa pun.
 
 Frost Runner adalah kendaraan musim dingin. Dijual hingga 31 Januari 2027 (UTC), dan salju turun di balapan saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.
+
+Santa Sleigh adalah edisi spesial liburan, dijual hingga 31 Desember 2026 (UTC). Dua rusa kutub menariknya dengan bunyi lonceng, dan salju turun saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.
 
 ## Album garasi
 

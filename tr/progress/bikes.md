@@ -33,10 +33,13 @@ Motorlara harcanan GP oyundan kalıcı olarak çıkarılır. Satın aldığın h
 | Sky Booster | Jetpack | Üst üste 10 yarış kazan. Şimdiye kadarki en uzun serin sayılır. Satın alınamaz |
 | Champion Gold | Superbike | [Haftalık Kupa](../rewards/weekly-cup.md)'yı kazan. Satın alınamaz |
 | Frost Runner | Kar motosikleti | [Haftalık Görevlerden](../rewards/quests-and-badges.md) 3 Buz Parçası veya 40.000 GP |
+| Santa Sleigh | Kızak | 3.000 GP, 31 Aralık 2026'ya kadar |
 
 Özel araçların farkı yalnızca görünüm ve sestir. Mağazadan aldığın en iyi motorun avantajlarını kullanırlar, bu yüzden onları sürerken hiçbir şey kaybetmezsin.
 
 Frost Runner bir kış aracıdır. 31 Ocak 2027'ye kadar (UTC) satılır ve onu sürerken yarışta kar yağar. Bir kez sahip olduğunda sende kalır.
+
+Santa Sleigh yılbaşına özeldir ve 31 Aralık 2026'ya kadar (UTC) satılır. İki ren geyiği onu çan sesleriyle çeker ve sen sürerken kar yağar. Bir kez sahip olduğunda sende kalır.
 
 ## Garaj albümü
 
