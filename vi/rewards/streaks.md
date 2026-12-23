@@ -51,4 +51,5 @@ Mỗi cuộc đua đều nạp thanh Nitro của bạn: **+25** khi thắng, **+
 Khiên bảo vệ chuỗi thắng của bạn một lần. Nếu bạn thua khi đang có Khiên, Khiên sẽ được dùng và chuỗi thắng của bạn vẫn được giữ nguyên. Cuộc đua đó vẫn tính là thua.
 
 * Bạn nhận được Khiên từ mốc hoàn GP khi thua 5 lần liên tiếp, hoặc từ [Cửa hàng Telegram Stars](../more/stars-shop.md) khi cửa hàng mở.
+* Bạn cũng nhận một Khiên vào ngày 7 của [thẻ điểm danh](free-gp.md) và khi xếp hạng 2 đến 10 ở [Cúp Tuần](weekly-cup.md).
 * Bạn có thể giữ tối đa 3 Khiên.

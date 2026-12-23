@@ -5,7 +5,7 @@ Ada banyak cara untuk mendapatkan GP tanpa membayar apa pun.
 | Hadiah | GP | Seberapa sering |
 | --- | --- | --- |
 | Bonus sambutan | 1,000 | Sekali, saat pertama kali membuka aplikasi |
-| Check-In Harian | 500 hingga 1,500 | Sekali sehari. Level lebih tinggi mendapat lebih banyak |
+| Check-In Harian | 500 hingga 3,000 | Sekali sehari. Bertambah selama 7 hari, dan level lebih tinggi mendapat lebih banyak |
 | Tonton Iklan | 250 | Hingga 5 kali sehari, berjarak 30 detik |
 | Bagikan kemenangan | 300 | Hingga 3 kali sehari. Setelah kemenangan spesial, ketuk Bagikan di banner yang muncul. Setiap kemenangan dihitung sekali |
 | Isi Ulang Saldo | 300 | Hingga 3 kali sehari, saat saldomu di bawah 200 GP. Kamu menonton iklan untuk mengklaimnya |
@@ -18,3 +18,21 @@ Ada banyak cara untuk mendapatkan GP tanpa membayar apa pun.
 Semua batas harian direset pada **00:00 UTC**.
 
 Kamu juga mendapat bonus GP dari rangkaian menang dan rangkaian kalah. Lihat [Streak, Nitro, dan Perisai](streaks.md).
+
+## Kartu check-in 7 hari
+
+Setiap check-in memberi hadiah levelmu (500 hingga 1,500 GP) ditambah bonus hari itu di kartu.
+
+| Hari | Bonus |
+| --- | --- |
+| 1 | - |
+| 2 | +100 GP |
+| 3 | +200 GP |
+| 4 | +300 GP |
+| 5 | +400 GP |
+| 6 | +500 GP |
+| 7 | +1,500 GP + 1 Perisai Beruntun |
+
+Setelah hari ke-7, kartu baru dimulai dari hari ke-1. Kamu bisa menyimpan hingga 3 Perisai; jika sudah punya 3, hari ke-7 hanya memberi GP.
+
+**Setiap kartu memaafkan satu hari yang terlewat.** Check-in keesokan harinya dan kamu melanjutkan dari posisi terakhir. Hari yang terlewat tidak memberi hadiah. Jika terlewat dua hari berturut-turut, atau dua kali di kartu yang sama, kartu dimulai lagi dari hari ke-1.

@@ -51,4 +51,5 @@ Setiap balapan mengisi meteran Nitro-mu: **+25** untuk menang, **+20** untuk kal
 Perisai melindungi rangkaian menangmu satu kali. Jika kamu kalah saat memiliki Perisai, Perisai akan terpakai dan rangkaianmu tetap terjaga. Balapan tersebut tetap dihitung kalah.
 
 * Kamu mendapat Perisai dari Rabat Comeback 5 kekalahan, atau dari [Toko Telegram Stars](../more/stars-shop.md) saat sedang buka.
+* Kamu juga mendapat satu pada hari ke-7 [kartu check-in](free-gp.md) dan jika finis di peringkat 2 hingga 10 [Piala Mingguan](weekly-cup.md).
 * Kamu bisa menyimpan hingga 3 Perisai.

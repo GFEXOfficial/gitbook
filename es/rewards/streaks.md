@@ -51,4 +51,5 @@ Cada carrera carga tu medidor de Nitro: **+25** por una victoria, **+20** por un
 Un escudo protege tu racha ganadora una vez. Si pierdes mientras tienes un escudo, el escudo se usa y tu racha sigue viva. La carrera sigue contando como derrota.
 
 * Consigues un escudo con un Reembolso por racha perdedora de 5 derrotas, o en la [tienda de Telegram Stars](../more/stars-shop.md) cuando está abierta.
+* También recibes uno el día 7 de la [tarjeta de check-in](free-gp.md) y al quedar del 2.º al 10.º en la [Copa Semanal](weekly-cup.md).
 * Puedes tener hasta 3 escudos.

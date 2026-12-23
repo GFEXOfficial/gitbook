@@ -51,4 +51,5 @@ Her yarış Nitro göstergeni doldurur: galibiyet için **+25**, kayıp için **
 Bir Kalkan, galibiyet serini bir kez korur. Elinde Kalkan varken kaybedersen Kalkan kullanılır ve serin bozulmadan devam eder. Yarış yine de kayıp sayılır.
 
 * 5 kayıplık Geri Dönüş İadesinden veya açık olduğunda [Telegram Stars mağazasından](../more/stars-shop.md) Kalkan alabilirsin.
+* Ayrıca [giriş kartının](free-gp.md) 7. gününde ve [Haftalık Kupa](weekly-cup.md)'da 2. ile 10. sıra arasında bitirince bir Kalkan alırsın.
 * En fazla 3 Kalkan tutabilirsin.

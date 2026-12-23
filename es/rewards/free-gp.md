@@ -5,7 +5,7 @@ Hay muchas formas de conseguir GP sin pagar nada.
 | Recompensa | GP | Frecuencia |
 | --- | --- | --- |
 | Bono de bienvenida | 1,000 | Una vez, cuando abres la app por primera vez |
-| Check-in diario | 500 a 1,500 | Una vez al día. Los niveles más altos reciben más |
+| Check-in diario | 500 a 3,000 | Una vez al día. Crece durante 7 días y los niveles más altos reciben más |
 | Ver anuncio | 250 | Hasta 5 veces al día, con 30 segundos de separación |
 | Compartir una victoria | 300 | Hasta 3 veces al día. Tras una victoria especial, toca Compartir en el aviso que aparece. Cada victoria cuenta una vez |
 | Recarga por saldo bajo | 300 | Hasta 3 veces al día, cuando tienes menos de 200 GP. Ves un anuncio para reclamarla |
@@ -18,3 +18,21 @@ Hay muchas formas de conseguir GP sin pagar nada.
 Todos los límites diarios se reinician a las **00:00 UTC**.
 
 También recibes GP de bono por rachas ganadoras y rachas perdedoras. Consulta [Rachas, Nitro y escudos](streaks.md).
+
+## Tarjeta de check-in de 7 días
+
+Cada check-in da la recompensa de tu nivel (500 a 1,500 GP) más el bono de ese día de la tarjeta.
+
+| Día | Bono |
+| --- | --- |
+| 1 | - |
+| 2 | +100 GP |
+| 3 | +200 GP |
+| 4 | +300 GP |
+| 5 | +400 GP |
+| 6 | +500 GP |
+| 7 | +1,500 GP + 1 escudo de racha |
+
+Después del día 7 empieza una tarjeta nueva en el día 1. Puedes tener hasta 3 escudos; si ya tienes 3, el día 7 solo da GP.
+
+**Cada tarjeta perdona un día perdido.** Haz check-in al día siguiente y sigues donde lo dejaste. El día perdido no da recompensa. Si pierdes dos días seguidos, o un segundo día en la misma tarjeta, la tarjeta vuelve a empezar en el día 1.

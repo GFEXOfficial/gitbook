@@ -51,4 +51,5 @@ Every race charges your Nitro meter: **+25** for a win, **+20** for a loss and *
 A Shield protects your win streak once. If you lose while holding a Shield, the Shield is used and your streak stays alive. The race is still a loss.
 
 * You get a Shield from a 5-loss Comeback Rebate, or from the [Telegram Stars shop](../more/stars-shop.md) when it is open.
+* You also get one on day 7 of the [check-in card](free-gp.md) and for finishing 2nd to 10th in the [Weekly Cup](weekly-cup.md).
 * You can hold up to 3 Shields.
