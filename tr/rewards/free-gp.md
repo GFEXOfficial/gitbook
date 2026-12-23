@@ -7,6 +7,7 @@ Hiçbir şey ödemeden GP almanın pek çok yolu vardır.
 | Hoş geldin bonusu | 1.000 | Uygulamayı ilk açtığında bir kez |
 | Günlük Giriş | 500 ile 1.500 arası | Günde bir kez. Daha yüksek seviyeler daha fazla alır |
 | Reklam İzle | 250 | Günde en fazla 5 kez, 30 saniye arayla |
+| Zaferini paylaş | 300 | Günde en fazla 3 kez. Özel bir galibiyetten sonra çıkan bildirimde Paylaş düğmesine dokun. Her galibiyet bir kez sayılır |
 | Düşük Bakiye Desteği | 300 | 200 GP'nin altındayken günde en fazla 3 kez. Almak için bir reklam izlersin |
 | Günlük Görevler | Her biri 200 ile 300 arası | Günde 3 görev. Bkz. [Günlük görevler ve rozetler](quests-and-badges.md) |
 | Haftalık Görevler | Her biri 300 ile 1.500 arası | Haftada 3 görev. Bkz. [Günlük görevler ve rozetler](quests-and-badges.md) |
