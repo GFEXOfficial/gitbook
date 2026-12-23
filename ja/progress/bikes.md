@@ -24,10 +24,13 @@
 
 ## 特別な乗り物
 
-<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold と Frost Runner" width="480"><figcaption><p>Champion Gold と Frost Runner</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/special-rides-5.jpg" alt="Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner" width="480"><figcaption><p>Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner</p></figcaption></figure>
 
 | 乗り物 | クラス | 入手方法 |
 | --- | --- | --- |
+| Dune Hopper | オフロードバイク | 35,000 GP |
+| Silver Comet | スーパーカー | 300,000 GP |
+| Sky Booster | ジェットパック | 10連勝で解放。これまでの最長連勝が対象です。購入はできません |
 | Champion Gold | スーパーバイク | [週間カップ](../rewards/weekly-cup.md) で優勝。購入はできません |
 | Frost Runner | スノーモービル | [週間ミッション](../rewards/quests-and-badges.md) の氷のかけら3個、または 40,000 GP |
 

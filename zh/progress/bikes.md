@@ -24,10 +24,13 @@
 
 ## 特别座驾
 
-<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold 与 Frost Runner" width="480"><figcaption><p>Champion Gold 与 Frost Runner</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/special-rides-5.jpg" alt="Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner" width="480"><figcaption><p>Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner</p></figcaption></figure>
 
 | 座驾 | 类型 | 获取方式 |
 | --- | --- | --- |
+| Dune Hopper | 越野摩托 | 35,000 GP |
+| Silver Comet | 超级跑车 | 300,000 GP |
+| Sky Booster | 喷气背包 | 连续赢得 10 场比赛。按你的历史最长连胜计算，无法购买 |
 | Champion Gold | 超级摩托 | 赢得[周杯](../rewards/weekly-cup.md)冠军，无法购买 |
 | Frost Runner | 雪地摩托 | 用[每周任务](../rewards/quests-and-badges.md)获得的 3 个冰霜碎片，或 40,000 GP |
 

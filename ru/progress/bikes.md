@@ -24,10 +24,13 @@ GP, потраченные на байки, сжигаются навсегда.
 
 ## Особый транспорт
 
-<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold и Frost Runner" width="480"><figcaption><p>Champion Gold и Frost Runner</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/special-rides-5.jpg" alt="Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner" width="480"><figcaption><p>Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner</p></figcaption></figure>
 
 | Транспорт | Класс | Как получить |
 | --- | --- | --- |
+| Dune Hopper | Эндуро | 35 000 GP |
+| Silver Comet | Суперкар | 300 000 GP |
+| Sky Booster | Джетпак | Выиграйте 10 заездов подряд. Учитывается ваша лучшая серия за всё время. Купить его нельзя |
 | Champion Gold | Супербайк | Выиграйте [Кубок недели](../rewards/weekly-cup.md). Купить его нельзя |
 | Frost Runner | Снегоход | 3 ледяных осколка за [задания недели](../rewards/quests-and-badges.md) или 40 000 GP |
 

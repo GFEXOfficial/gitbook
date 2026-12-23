@@ -24,10 +24,13 @@ GP yang dipakai untuk membeli motor dihapus dari game secara permanen. Kamu teta
 
 ## Kendaraan spesial
 
-<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold dan Frost Runner" width="480"><figcaption><p>Champion Gold dan Frost Runner</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/special-rides-5.jpg" alt="Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner" width="480"><figcaption><p>Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner</p></figcaption></figure>
 
 | Kendaraan | Kelas | Cara mendapatkannya |
 | --- | --- | --- |
+| Dune Hopper | Motor off-road | 35,000 GP |
+| Silver Comet | Supercar | 300,000 GP |
+| Sky Booster | Jetpack | Menangkan 10 balapan beruntun. Rekor beruntun terpanjangmu yang dihitung. Tidak bisa dibeli |
 | Champion Gold | Superbike | Menangkan [Piala Mingguan](../rewards/weekly-cup.md). Tidak bisa dibeli |
 | Frost Runner | Mobil salju | 3 Pecahan Es dari [Misi Mingguan](../rewards/quests-and-badges.md), atau 40,000 GP |
 

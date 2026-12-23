@@ -24,10 +24,13 @@ Los GP gastados en motos se eliminan del juego para siempre. Conservas cada moto
 
 ## Vehículos especiales
 
-<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold y Frost Runner" width="480"><figcaption><p>Champion Gold y Frost Runner</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/special-rides-5.jpg" alt="Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner" width="480"><figcaption><p>Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner</p></figcaption></figure>
 
 | Vehículo | Clase | Cómo conseguirlo |
 | --- | --- | --- |
+| Dune Hopper | Moto todoterreno | 35,000 GP |
+| Silver Comet | Superdeportivo | 300,000 GP |
+| Sky Booster | Jetpack | Gana 10 carreras seguidas. Cuenta tu racha más larga de siempre. No se puede comprar |
 | Champion Gold | Superbike | Gana la [Copa Semanal](../rewards/weekly-cup.md). No se puede comprar |
 | Frost Runner | Moto de nieve | 3 fragmentos de hielo de las [misiones semanales](../rewards/quests-and-badges.md), o 40,000 GP |
 

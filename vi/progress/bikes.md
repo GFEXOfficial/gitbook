@@ -24,10 +24,13 @@ GP đã dùng để mua xe sẽ bị loại bỏ vĩnh viễn khỏi trò chơi.
 
 ## Xe đặc biệt
 
-<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold và Frost Runner" width="480"><figcaption><p>Champion Gold và Frost Runner</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/special-rides-5.jpg" alt="Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner" width="480"><figcaption><p>Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner</p></figcaption></figure>
 
 | Xe | Hạng | Cách nhận |
 | --- | --- | --- |
+| Dune Hopper | Xe địa hình | 35,000 GP |
+| Silver Comet | Siêu xe | 300,000 GP |
+| Sky Booster | Jetpack | Thắng 10 cuộc đua liên tiếp. Tính theo chuỗi thắng dài nhất từ trước đến nay của bạn. Không thể mua |
 | Champion Gold | Superbike | Vô địch [Cúp Tuần](../rewards/weekly-cup.md). Không thể mua |
 | Frost Runner | Xe trượt tuyết | 3 Mảnh Băng từ [Nhiệm vụ tuần](../rewards/quests-and-badges.md), hoặc 40,000 GP |
 

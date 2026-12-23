@@ -24,10 +24,13 @@ Motorlara harcanan GP oyundan kalıcı olarak çıkarılır. Satın aldığın h
 
 ## Özel araçlar
 
-<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold ve Frost Runner" width="480"><figcaption><p>Champion Gold ve Frost Runner</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/special-rides-5.jpg" alt="Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner" width="480"><figcaption><p>Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner</p></figcaption></figure>
 
 | Araç | Sınıf | Nasıl alınır |
 | --- | --- | --- |
+| Dune Hopper | Arazi motoru | 35.000 GP |
+| Silver Comet | Süper otomobil | 300.000 GP |
+| Sky Booster | Jetpack | Üst üste 10 yarış kazan. Şimdiye kadarki en uzun serin sayılır. Satın alınamaz |
 | Champion Gold | Superbike | [Haftalık Kupa](../rewards/weekly-cup.md)'yı kazan. Satın alınamaz |
 | Frost Runner | Kar motosikleti | [Haftalık Görevlerden](../rewards/quests-and-badges.md) 3 Buz Parçası veya 40.000 GP |
 

@@ -24,10 +24,13 @@ GP spent on bikes is removed from the game for good. You keep every bike you buy
 
 ## Special rides
 
-<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold and Frost Runner" width="480"><figcaption><p>Champion Gold and Frost Runner</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/special-rides-5.jpg" alt="Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner" width="480"><figcaption><p>Dune Hopper, Silver Comet, Sky Booster, Champion Gold, Frost Runner</p></figcaption></figure>
 
 | Ride | Class | How to get it |
 | --- | --- | --- |
+| Dune Hopper | Off-road bike | 35,000 GP |
+| Silver Comet | Supercar | 300,000 GP |
+| Sky Booster | Jetpack | Win 10 races in a row. Your longest streak ever counts. It cannot be bought |
 | Champion Gold | Superbike | Win the [Weekly Cup](../rewards/weekly-cup.md). It cannot be bought |
 | Frost Runner | Snowmobile | 3 Frost Shards from [weekly missions](../rewards/quests-and-badges.md), or 40,000 GP |
 
