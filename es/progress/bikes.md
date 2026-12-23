@@ -21,3 +21,16 @@ La velocidad que aparece durante una carrera (por ejemplo, 115 km/h en la scoote
 {% endhint %}
 
 Los GP gastados en motos se eliminan del juego para siempre. Conservas cada moto que compras y puedes cambiar entre ellas en cualquier momento.
+
+## Vehículos especiales
+
+<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold y Frost Runner" width="480"><figcaption><p>Champion Gold y Frost Runner</p></figcaption></figure>
+
+| Vehículo | Clase | Cómo conseguirlo |
+| --- | --- | --- |
+| Champion Gold | Superbike | Gana la [Copa Semanal](../rewards/weekly-cup.md). No se puede comprar |
+| Frost Runner | Moto de nieve | 3 fragmentos de hielo de las [misiones semanales](../rewards/quests-and-badges.md), o 40,000 GP |
+
+Los vehículos especiales solo cambian el aspecto y el sonido. Usan las ventajas de la mejor moto de la tienda que tengas, así que no pierdes nada al usarlos.
+
+La Frost Runner es un vehículo de invierno. Se vende hasta el 31 de enero de 2027 (UTC), y nieva en la carrera mientras la usas. Cuando la tienes, es tuya para siempre.

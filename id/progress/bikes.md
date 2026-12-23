@@ -21,3 +21,16 @@ Kecepatan yang tampil saat balapan (misalnya 115 km/h di skuter, 345 km/h di hyp
 {% endhint %}
 
 GP yang dipakai untuk membeli motor dihapus dari game secara permanen. Kamu tetap memiliki setiap motor yang dibeli dan bisa menggantinya kapan saja.
+
+## Kendaraan spesial
+
+<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold dan Frost Runner" width="480"><figcaption><p>Champion Gold dan Frost Runner</p></figcaption></figure>
+
+| Kendaraan | Kelas | Cara mendapatkannya |
+| --- | --- | --- |
+| Champion Gold | Superbike | Menangkan [Piala Mingguan](../rewards/weekly-cup.md). Tidak bisa dibeli |
+| Frost Runner | Mobil salju | 3 Pecahan Es dari [Misi Mingguan](../rewards/quests-and-badges.md), atau 40,000 GP |
+
+Kendaraan spesial hanya berbeda tampilan dan suaranya. Kendaraan ini memakai perk motor toko terbaik yang kamu miliki, jadi kamu tidak kehilangan apa pun.
+
+Frost Runner adalah kendaraan musim dingin. Dijual hingga 31 Januari 2027 (UTC), dan salju turun di balapan saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.

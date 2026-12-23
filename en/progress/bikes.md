@@ -21,3 +21,16 @@ The speed shown during a race (for example 115 km/h on the scooter, 345 km/h on 
 {% endhint %}
 
 GP spent on bikes is removed from the game for good. You keep every bike you buy and can switch between them at any time.
+
+## Special rides
+
+<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold and Frost Runner" width="480"><figcaption><p>Champion Gold and Frost Runner</p></figcaption></figure>
+
+| Ride | Class | How to get it |
+| --- | --- | --- |
+| Champion Gold | Superbike | Win the [Weekly Cup](../rewards/weekly-cup.md). It cannot be bought |
+| Frost Runner | Snowmobile | 3 Frost Shards from [weekly missions](../rewards/quests-and-badges.md), or 40,000 GP |
+
+Special rides are about looks and sound. They use the perks of the best shop bike you own, so you lose nothing by riding them.
+
+The Frost Runner is a winter ride. It is sold until 31 January 2027 (UTC), and snow falls in the race while you ride it. Once you own it, you keep it.

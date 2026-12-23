@@ -10,6 +10,18 @@
 | 2 yarış kazan | 250 GP |
 | Yarışlarda 1.000 GP kullan | 300 GP |
 
+## Haftalık Görevler
+
+Haftalık Görevler, Pazartesi 00:00 UTC saatinden itibaren biten her yarışı sayar. Galibiyet, yenilgi ve beraberliklerin hepsi sayılır.
+
+| Bir haftadaki yarış | Ödül |
+| --- | --- |
+| 10 yarış | 300 GP |
+| 30 yarış | 700 GP |
+| 60 yarış | 1.500 GP + 1 Buz Parçası |
+
+**Ödüller** sekmesinden al. Almadığın ödüller bir hafta daha açık kalır. Buz Parçaları kış sezonunda, 31 Ocak 2027'ye kadar verilir.
+
 ## Rozetler
 
 Bir rozet aç, bonus GP için rozeti al, ardından liderlik tablolarında adının yanında göstermek için birini kuşan.

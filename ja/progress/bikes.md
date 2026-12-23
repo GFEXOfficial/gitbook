@@ -21,3 +21,16 @@
 {% endhint %}
 
 バイクの購入に使った GP は永久にゲームから取り除かれます。購入したバイクはずっと手元に残り、いつでも切り替えられます。
+
+## 特別な乗り物
+
+<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold と Frost Runner" width="480"><figcaption><p>Champion Gold と Frost Runner</p></figcaption></figure>
+
+| 乗り物 | クラス | 入手方法 |
+| --- | --- | --- |
+| Champion Gold | スーパーバイク | [週間カップ](../rewards/weekly-cup.md) で優勝。購入はできません |
+| Frost Runner | スノーモービル | [週間ミッション](../rewards/quests-and-badges.md) の氷のかけら3個、または 40,000 GP |
+
+特別な乗り物の違いは見た目と音だけです。持っている中で一番良いショップのバイクの特典がそのまま使われるので、乗り換えても損はありません。
+
+Frost Runner は冬限定の乗り物です。販売は2027年1月31日（UTC）までで、乗っている間はレースに雪が降ります。一度手に入れれば、ずっと使えます。

@@ -21,3 +21,16 @@ Tốc độ hiển thị trong cuộc đua (ví dụ 115 km/h trên xe tay ga, 3
 {% endhint %}
 
 GP đã dùng để mua xe sẽ bị loại bỏ vĩnh viễn khỏi trò chơi. Bạn giữ lại mọi chiếc xe đã mua và có thể đổi xe bất cứ lúc nào.
+
+## Xe đặc biệt
+
+<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold và Frost Runner" width="480"><figcaption><p>Champion Gold và Frost Runner</p></figcaption></figure>
+
+| Xe | Hạng | Cách nhận |
+| --- | --- | --- |
+| Champion Gold | Superbike | Vô địch [Cúp Tuần](../rewards/weekly-cup.md). Không thể mua |
+| Frost Runner | Xe trượt tuyết | 3 Mảnh Băng từ [Nhiệm vụ tuần](../rewards/quests-and-badges.md), hoặc 40,000 GP |
+
+Xe đặc biệt chỉ khác về diện mạo và âm thanh. Xe dùng ưu đãi của chiếc xe tốt nhất bạn đã mua trong cửa hàng, nên bạn không mất gì khi lái.
+
+Frost Runner là xe mùa đông. Xe được bán đến ngày 31 tháng 1 năm 2027 (UTC), và tuyết rơi trong cuộc đua khi bạn lái xe này. Khi đã có xe, bạn giữ xe mãi mãi.

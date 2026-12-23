@@ -10,6 +10,18 @@ Tres misiones se reinician cada día a las 00:00 UTC. Reclama cada una en la pes
 | Gana 2 carreras | 250 GP |
 | Usa 1,000 GP en carreras | 300 GP |
 
+## Misiones semanales
+
+Las misiones semanales cuentan cada carrera terminada desde el lunes a las 00:00 UTC. Cuentan las victorias, las derrotas y los empates.
+
+| Carreras en una semana | Recompensa |
+| --- | --- |
+| 10 carreras | 300 GP |
+| 30 carreras | 700 GP |
+| 60 carreras | 1,500 GP + 1 fragmento de hielo |
+
+Reclámalas en la pestaña Premios. Las recompensas sin reclamar siguen disponibles una semana más. Los fragmentos de hielo se dan en la temporada de invierno, hasta el 31 de enero de 2027.
+
 ## Insignias
 
 Desbloquea una insignia, reclámala para obtener GP de bono y equípala para mostrarla junto a tu nombre en las clasificaciones.

@@ -10,6 +10,18 @@ Tiga misi direset setiap hari pada 00:00 UTC. Klaim masing-masing di tab Hadiah 
 | Menangkan 2 balapan | 250 GP |
 | Pakai 1,000 GP di balapan | 300 GP |
 
+## Misi Mingguan
+
+Misi Mingguan menghitung setiap balapan yang selesai sejak Senin 00:00 UTC. Menang, kalah, dan seri semuanya dihitung.
+
+| Balapan dalam seminggu | Hadiah |
+| --- | --- |
+| 10 balapan | 300 GP |
+| 30 balapan | 700 GP |
+| 60 balapan | 1,500 GP + 1 Pecahan Es |
+
+Klaim di tab Hadiah. Hadiah yang belum diklaim masih bisa diambil selama satu minggu lagi. Pecahan Es diberikan pada musim dingin, hingga 31 Januari 2027.
+
 ## Lencana
 
 Buka lencana, klaim untuk mendapat bonus GP, lalu pakai satu agar tampil di samping namamu di papan peringkat.

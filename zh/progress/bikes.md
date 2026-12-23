@@ -21,3 +21,16 @@
 {% endhint %}
 
 购买摩托车花费的 GP 将从游戏中永久销毁。你购买的每一辆摩托车都会永久保留，并可随时切换装备。
+
+## 特别座驾
+
+<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold 与 Frost Runner" width="480"><figcaption><p>Champion Gold 与 Frost Runner</p></figcaption></figure>
+
+| 座驾 | 类型 | 获取方式 |
+| --- | --- | --- |
+| Champion Gold | 超级摩托 | 赢得[周杯](../rewards/weekly-cup.md)冠军，无法购买 |
+| Frost Runner | 雪地摩托 | 用[每周任务](../rewards/quests-and-badges.md)获得的 3 个冰霜碎片，或 40,000 GP |
+
+特别座驾只有外观和声音不同。它们沿用你已拥有的最佳商店摩托车的加成，所以使用它们不会有任何损失。
+
+Frost Runner 是冬季座驾，出售至 2027 年 1 月 31 日（UTC）。驾驶它时，比赛中会下雪。一旦拥有，便永久属于你。

@@ -21,3 +21,16 @@ Yarış sırasında gösterilen hız (örneğin scooterda 115 km/h, hyperbike'ta
 {% endhint %}
 
 Motorlara harcanan GP oyundan kalıcı olarak çıkarılır. Satın aldığın her motor sende kalır ve istediğin zaman aralarında geçiş yapabilirsin.
+
+## Özel araçlar
+
+<figure><img src="../.gitbook/assets/special-rides.jpg" alt="Champion Gold ve Frost Runner" width="480"><figcaption><p>Champion Gold ve Frost Runner</p></figcaption></figure>
+
+| Araç | Sınıf | Nasıl alınır |
+| --- | --- | --- |
+| Champion Gold | Superbike | [Haftalık Kupa](../rewards/weekly-cup.md)'yı kazan. Satın alınamaz |
+| Frost Runner | Kar motosikleti | [Haftalık Görevlerden](../rewards/quests-and-badges.md) 3 Buz Parçası veya 40.000 GP |
+
+Özel araçların farkı yalnızca görünüm ve sestir. Mağazadan aldığın en iyi motorun avantajlarını kullanırlar, bu yüzden onları sürerken hiçbir şey kaybetmezsin.
+
+Frost Runner bir kış aracıdır. 31 Ocak 2027'ye kadar (UTC) satılır ve onu sürerken yarışta kar yağar. Bir kez sahip olduğunda sende kalır.

@@ -10,6 +10,18 @@ Ba nhiệm vụ đặt lại mỗi ngày lúc 00:00 UTC. Nhận từng phần th
 | Thắng 2 cuộc đua | 250 GP |
 | Dùng 1,000 GP trong các cuộc đua | 300 GP |
 
+## Nhiệm vụ tuần
+
+Nhiệm vụ tuần tính mọi cuộc đua đã hoàn thành từ 00:00 UTC Thứ Hai. Thắng, thua và hòa đều được tính.
+
+| Số cuộc đua trong tuần | Phần thưởng |
+| --- | --- |
+| 10 cuộc đua | 300 GP |
+| 30 cuộc đua | 700 GP |
+| 60 cuộc đua | 1,500 GP + 1 Mảnh Băng |
+
+Nhận thưởng trên tab Thưởng. Phần thưởng chưa nhận vẫn còn thêm một tuần nữa. Mảnh Băng được trao trong mùa đông, đến ngày 31 tháng 1 năm 2027.
+
 ## Huy hiệu
 
 Mở khóa huy hiệu, nhận để lấy GP thưởng, sau đó trang bị một huy hiệu để hiển thị cạnh tên bạn trên bảng xếp hạng.

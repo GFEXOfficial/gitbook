@@ -9,6 +9,7 @@ Hiçbir şey ödemeden GP almanın pek çok yolu vardır.
 | Reklam İzle | 250 | Günde en fazla 5 kez, 30 saniye arayla |
 | Düşük Bakiye Desteği | 300 | 200 GP'nin altındayken günde en fazla 3 kez. Almak için bir reklam izlersin |
 | Günlük Görevler | Her biri 200 ile 300 arası | Günde 3 görev. Bkz. [Günlük görevler ve rozetler](quests-and-badges.md) |
+| Haftalık Görevler | Her biri 300 ile 1.500 arası | Haftada 3 görev. Bkz. [Günlük görevler ve rozetler](quests-and-badges.md) |
 | Rozetler | Her biri 100 ile 1.500 arası | Rozet başına bir kez |
 | Arkadaş davet et | 500 | 3 yarış oynayan her arkadaş için. Bkz. [Arkadaş davet et](../more/invite.md) |
 | Haftalık Kupa | 1.500 ile 10.000 arası | Her hafta ilk 10'a girenler. Bkz. [Haftalık Kupa](weekly-cup.md) |
