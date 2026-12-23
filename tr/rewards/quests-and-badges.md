@@ -33,9 +33,9 @@ Bir rozet aç, bonus GP için rozeti al, ardından liderlik tablolarında adın�
 | ⚡ Unstoppable | Üst üste 5 yarış kazan | 500 GP | Seri Bonusu sınırı +5% |
 | 👑 Gap King | Üst üste 10 yarış kazan | 1.500 GP | Seri Bonusu sınırı +10% |
 | 🏁 Centurion | 100 yarış oyna | 600 GP | İade +3%p |
-| Garage Rider | Geliştirilmiş bir motora sahip ol | 300 GP | Kazanç +0.005x |
-| Weekly Regular | 7 gün üst üste giriş yap | 400 GP | İade +2%p |
-| Road Veteran | Yarışlarda 50.000 GP kullan | 500 GP | Kazanç +0.01x |
+| 🏍️ Garage Rider | Geliştirilmiş bir motora sahip ol | 300 GP | Kazanç +0.005x |
+| 📅 Weekly Regular | 7 gün üst üste giriş yap | 400 GP | İade +2%p |
+| 💎 Road Veteran | Yarışlarda 50.000 GP kullan | 500 GP | Kazanç +0.01x |
 | 🥉 Cup Podium | Haftalık Kupayı ilk 3'te bitir | | Kazanç +0.015x |
 | 🏆 Cup Champion | Haftalık Kupayı kazan | | Kazanç +0.02x |
 | 🔑 Key Collector | 3 araca sahip ol | 500 GP | Kazanç +0.005x |

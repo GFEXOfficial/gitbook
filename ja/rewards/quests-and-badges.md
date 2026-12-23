@@ -33,9 +33,9 @@
 | ⚡ Unstoppable | 5連勝する | 500 GP | 連勝ボーナス上限 +5% |
 | 👑 Gap King | 10連勝する | 1,500 GP | 連勝ボーナス上限 +10% |
 | 🏁 Centurion | 100レースプレイする | 600 GP | 還元 +3%p |
-| Garage Rider | 強化バイクを所有する | 300 GP | 勝利 +0.005x |
-| Weekly Regular | 7日連続でチェックインする | 400 GP | 還元 +2%p |
-| Road Veteran | レースで累計 50,000 GP 使う | 500 GP | 勝利 +0.01x |
+| 🏍️ Garage Rider | 強化バイクを所有する | 300 GP | 勝利 +0.005x |
+| 📅 Weekly Regular | 7日連続でチェックインする | 400 GP | 還元 +2%p |
+| 💎 Road Veteran | レースで累計 50,000 GP 使う | 500 GP | 勝利 +0.01x |
 | 🥉 Cup Podium | 週間カップで3位以内に入る | | 勝利 +0.015x |
 | 🏆 Cup Champion | 週間カップで優勝する | | 勝利 +0.02x |
 | 🔑 Key Collector | 乗り物を3台所有する | 500 GP | 勝利 +0.005x |

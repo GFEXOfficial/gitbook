@@ -33,9 +33,9 @@ Desbloquea una insignia, reclámala para obtener GP de bono y equípala para mos
 | ⚡ Unstoppable | Gana 5 seguidas | 500 GP | Tope del bono de racha +5% |
 | 👑 Gap King | Gana 10 seguidas | 1,500 GP | Tope del bono de racha +10% |
 | 🏁 Centurion | Juega 100 carreras | 600 GP | Reembolso +3%p |
-| Garage Rider | Ten una moto mejorada | 300 GP | Victoria +0.005x |
-| Weekly Regular | Haz check-in 7 días seguidos | 400 GP | Reembolso +2%p |
-| Road Veteran | Usa 50,000 GP en carreras | 500 GP | Victoria +0.01x |
+| 🏍️ Garage Rider | Ten una moto mejorada | 300 GP | Victoria +0.005x |
+| 📅 Weekly Regular | Haz check-in 7 días seguidos | 400 GP | Reembolso +2%p |
+| 💎 Road Veteran | Usa 50,000 GP en carreras | 500 GP | Victoria +0.01x |
 | 🥉 Cup Podium | Termina en el top 3 de la Copa Semanal | | Victoria +0.015x |
 | 🏆 Cup Champion | Gana la Copa Semanal | | Victoria +0.02x |
 | 🔑 Key Collector | Ten 3 vehículos | 500 GP | Victoria +0.005x |

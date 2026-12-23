@@ -33,9 +33,9 @@
 | ⚡ Unstoppable | 达成 5 连胜 | 500 GP | 连胜奖励上限 +5% |
 | 👑 Gap King | 达成 10 连胜 | 1,500 GP | 连胜奖励上限 +10% |
 | 🏁 Centurion | 参加 100 场比赛 | 600 GP | 返还 +3%p |
-| Garage Rider | 拥有一辆升级摩托车 | 300 GP | 获胜 +0.005x |
-| Weekly Regular | 连续签到 7 天 | 400 GP | 返还 +2%p |
-| Road Veteran | 在比赛中累计使用 50,000 GP | 500 GP | 获胜 +0.01x |
+| 🏍️ Garage Rider | 拥有一辆升级摩托车 | 300 GP | 获胜 +0.005x |
+| 📅 Weekly Regular | 连续签到 7 天 | 400 GP | 返还 +2%p |
+| 💎 Road Veteran | 在比赛中累计使用 50,000 GP | 500 GP | 获胜 +0.01x |
 | 🥉 Cup Podium | 在周杯中进入前 3 名 | | 获胜 +0.015x |
 | 🏆 Cup Champion | 赢得周杯冠军 | | 获胜 +0.02x |
 | 🔑 Key Collector | 拥有 3 辆座驾 | 500 GP | 获胜 +0.005x |

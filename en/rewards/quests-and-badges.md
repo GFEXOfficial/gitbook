@@ -33,9 +33,9 @@ Unlock a badge, claim it for bonus GP, then equip one to show it next to your na
 | ⚡ Unstoppable | Win 5 in a row | 500 GP | Streak Bonus cap +5% |
 | 👑 Gap King | Win 10 in a row | 1,500 GP | Streak Bonus cap +10% |
 | 🏁 Centurion | Play 100 races | 600 GP | Comeback +3%p |
-| Garage Rider | Own an upgraded bike | 300 GP | Win +0.005x |
-| Weekly Regular | Check in 7 days in a row | 400 GP | Comeback +2%p |
-| Road Veteran | Use 50,000 GP in races | 500 GP | Win +0.01x |
+| 🏍️ Garage Rider | Own an upgraded bike | 300 GP | Win +0.005x |
+| 📅 Weekly Regular | Check in 7 days in a row | 400 GP | Comeback +2%p |
+| 💎 Road Veteran | Use 50,000 GP in races | 500 GP | Win +0.01x |
 | 🥉 Cup Podium | Finish top 3 in the Weekly Cup | | Win +0.015x |
 | 🏆 Cup Champion | Win the Weekly Cup | | Win +0.02x |
 | 🔑 Key Collector | Own 3 rides | 500 GP | Win +0.005x |

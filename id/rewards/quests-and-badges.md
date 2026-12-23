@@ -33,9 +33,9 @@ Buka lencana, klaim untuk mendapat bonus GP, lalu pakai satu agar tampil di samp
 | ⚡ Unstoppable | Menang 5 kali berturut-turut | 500 GP | Batas Bonus Streak +5% |
 | 👑 Gap King | Menang 10 kali berturut-turut | 1,500 GP | Batas Bonus Streak +10% |
 | 🏁 Centurion | Mainkan 100 balapan | 600 GP | Comeback +3%p |
-| Garage Rider | Punya motor upgrade | 300 GP | Menang +0.005x |
-| Weekly Regular | Check-in 7 hari berturut-turut | 400 GP | Comeback +2%p |
-| Road Veteran | Pakai 50,000 GP di balapan | 500 GP | Menang +0.01x |
+| 🏍️ Garage Rider | Punya motor upgrade | 300 GP | Menang +0.005x |
+| 📅 Weekly Regular | Check-in 7 hari berturut-turut | 400 GP | Comeback +2%p |
+| 💎 Road Veteran | Pakai 50,000 GP di balapan | 500 GP | Menang +0.01x |
 | 🥉 Cup Podium | Finis 3 besar di Piala Mingguan | | Menang +0.015x |
 | 🏆 Cup Champion | Juara Piala Mingguan | | Menang +0.02x |
 | 🔑 Key Collector | Miliki 3 kendaraan | 500 GP | Menang +0.005x |

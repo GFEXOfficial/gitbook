@@ -33,9 +33,9 @@ Mở khóa huy hiệu, nhận để lấy GP thưởng, sau đó trang bị mộ
 | ⚡ Unstoppable | Thắng 5 lần liên tiếp | 500 GP | Trần thưởng chuỗi +5% |
 | 👑 Gap King | Thắng 10 lần liên tiếp | 1,500 GP | Trần thưởng chuỗi +10% |
 | 🏁 Centurion | Chơi 100 cuộc đua | 600 GP | Hoàn +3%p |
-| Garage Rider | Sở hữu một xe nâng cấp | 300 GP | Thắng +0.005x |
-| Weekly Regular | Điểm danh 7 ngày liên tiếp | 400 GP | Hoàn +2%p |
-| Road Veteran | Dùng 50,000 GP trong các cuộc đua | 500 GP | Thắng +0.01x |
+| 🏍️ Garage Rider | Sở hữu một xe nâng cấp | 300 GP | Thắng +0.005x |
+| 📅 Weekly Regular | Điểm danh 7 ngày liên tiếp | 400 GP | Hoàn +2%p |
+| 💎 Road Veteran | Dùng 50,000 GP trong các cuộc đua | 500 GP | Thắng +0.01x |
 | 🥉 Cup Podium | Về top 3 trong Cúp Tuần | | Thắng +0.015x |
 | 🏆 Cup Champion | Vô địch Cúp Tuần | | Thắng +0.02x |
 | 🔑 Key Collector | Sở hữu 3 xe | 500 GP | Thắng +0.005x |
