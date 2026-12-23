@@ -26,15 +26,21 @@
 
 解锁徽章后，可领取额外 GP 奖励，还可以装备其中一枚，显示在排行榜上你的名字旁边。
 
-| 徽章 | 解锁方式 | 奖励 |
-| --- | --- | --- |
-| 🎯 First Spark | 赢得 1 场比赛 | 100 GP |
-| 🔥 Hot Hand | 达成 3 连胜 | 250 GP |
-| ⚡ Unstoppable | 达成 5 连胜 | 500 GP |
-| 👑 Gap King | 达成 10 连胜 | 1,500 GP |
-| 🏁 Centurion | 参加 100 场比赛 | 600 GP |
-| Garage Rider | 拥有一辆升级摩托车 | 300 GP |
-| Weekly Regular | 连续签到 7 天 | 400 GP |
-| High Roller | 在比赛中累计使用 50,000 GP | 500 GP |
-| 🥉 Cup Podium | 在周杯中进入前 3 名 | |
-| 🏆 Cup Champion | 赢得周杯冠军 | |
+| 徽章 | 解锁方式 | 奖励 | 装备时的加成 |
+| --- | --- | --- | --- |
+| 🎯 First Spark | 赢得 1 场比赛 | 100 GP | 返还 +1%p |
+| 🔥 Hot Hand | 达成 3 连胜 | 250 GP | 连胜奖励上限 +3% |
+| ⚡ Unstoppable | 达成 5 连胜 | 500 GP | 连胜奖励上限 +5% |
+| 👑 Gap King | 达成 10 连胜 | 1,500 GP | 连胜奖励上限 +10% |
+| 🏁 Centurion | 参加 100 场比赛 | 600 GP | 返还 +3%p |
+| Garage Rider | 拥有一辆升级摩托车 | 300 GP | 获胜 +0.005x |
+| Weekly Regular | 连续签到 7 天 | 400 GP | 返还 +2%p |
+| Road Veteran | 在比赛中累计使用 50,000 GP | 500 GP | 获胜 +0.01x |
+| 🥉 Cup Podium | 在周杯中进入前 3 名 | | 获胜 +0.015x |
+| 🏆 Cup Champion | 赢得周杯冠军 | | 获胜 +0.02x |
+| 🔑 Key Collector | 拥有 3 辆座驾 | 500 GP | 获胜 +0.005x |
+| 🧰 Full Garage | 拥有 5 辆座驾 | 2,000 GP | 获胜 +0.01x |
+| 🌟 Showroom | 拥有 7 辆座驾 | 5,000 GP | 获胜 +0.015x |
+| 🏛️ Ride Museum | 拥有 9 辆座驾 | 15,000 GP | 获胜 +0.02x |
+
+只有装备中的徽章会提供加成。它与座驾加成叠加，且绝不会影响比赛胜负。

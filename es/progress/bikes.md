@@ -37,3 +37,16 @@ Los GP gastados en motos se eliminan del juego para siempre. Conservas cada moto
 Los vehículos especiales solo cambian el aspecto y el sonido. Usan las ventajas de la mejor moto de la tienda que tengas, así que no pierdes nada al usarlos.
 
 La Frost Runner es un vehículo de invierno. Se vende hasta el 31 de enero de 2027 (UTC), y nieva en la carrera mientras la usas. Cuando la tienes, es tuya para siempre.
+
+## Álbum del garaje
+
+El Cyber Garage de la pestaña Premios muestra todos los vehículos que has reunido. Al llegar a cada paso puedes reclamar GP y una insignia, una sola vez. El scooter inicial cuenta.
+
+| Vehículos | Recompensa | Insignia |
+| --- | --- | --- |
+| 3 | 500 GP | 🔑 Key Collector |
+| 5 | 2,000 GP | 🧰 Full Garage |
+| 7 | 5,000 GP | 🌟 Showroom |
+| 9 | 15,000 GP | 🏛️ Ride Museum |
+
+Puedes completar el álbum sin la Champion Gold. Cada insignia tiene además una pequeña ventaja: consulta [Misiones diarias e insignias](../rewards/quests-and-badges.md).

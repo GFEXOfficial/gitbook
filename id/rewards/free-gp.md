@@ -11,7 +11,7 @@ Ada banyak cara untuk mendapatkan GP tanpa membayar apa pun.
 | Isi Ulang Saldo | 300 | Hingga 3 kali sehari, saat saldomu di bawah 200 GP. Kamu menonton iklan untuk mengklaimnya |
 | Misi Harian | 200 hingga 300 per misi | 3 misi sehari. Lihat [Misi Harian dan lencana](quests-and-badges.md) |
 | Misi Mingguan | 300 hingga 1,500 per misi | 3 misi seminggu. Lihat [Misi Harian dan lencana](quests-and-badges.md) |
-| Lencana | 100 hingga 1,500 per lencana | Sekali per lencana |
+| Lencana | 100 hingga 15,000 per lencana | Sekali per lencana |
 | Undang teman | 500 | Per teman yang bermain 3 balapan. Lihat [Undang teman](../more/invite.md) |
 | Piala Mingguan | 1,500 hingga 10,000 | 10 besar setiap minggu. Lihat [Piala Mingguan](weekly-cup.md) |
 

@@ -26,15 +26,21 @@ Haftalık Görevler, Pazartesi 00:00 UTC saatinden itibaren biten her yarışı 
 
 Bir rozet aç, bonus GP için rozeti al, ardından liderlik tablolarında adının yanında göstermek için birini kuşan.
 
-| Rozet | Nasıl açılır | Ödül |
-| --- | --- | --- |
-| 🎯 First Spark | Bir yarış kazan | 100 GP |
-| 🔥 Hot Hand | Üst üste 3 yarış kazan | 250 GP |
-| ⚡ Unstoppable | Üst üste 5 yarış kazan | 500 GP |
-| 👑 Gap King | Üst üste 10 yarış kazan | 1.500 GP |
-| 🏁 Centurion | 100 yarış oyna | 600 GP |
-| Garage Rider | Geliştirilmiş bir motora sahip ol | 300 GP |
-| Weekly Regular | 7 gün üst üste giriş yap | 400 GP |
-| High Roller | Yarışlarda 50.000 GP kullan | 500 GP |
-| 🥉 Cup Podium | Haftalık Kupayı ilk 3'te bitir | |
-| 🏆 Cup Champion | Haftalık Kupayı kazan | |
+| Rozet | Nasıl açılır | Ödül | Kuşanınca avantajı |
+| --- | --- | --- | --- |
+| 🎯 First Spark | Bir yarış kazan | 100 GP | İade +1%p |
+| 🔥 Hot Hand | Üst üste 3 yarış kazan | 250 GP | Seri Bonusu sınırı +3% |
+| ⚡ Unstoppable | Üst üste 5 yarış kazan | 500 GP | Seri Bonusu sınırı +5% |
+| 👑 Gap King | Üst üste 10 yarış kazan | 1.500 GP | Seri Bonusu sınırı +10% |
+| 🏁 Centurion | 100 yarış oyna | 600 GP | İade +3%p |
+| Garage Rider | Geliştirilmiş bir motora sahip ol | 300 GP | Kazanç +0.005x |
+| Weekly Regular | 7 gün üst üste giriş yap | 400 GP | İade +2%p |
+| Road Veteran | Yarışlarda 50.000 GP kullan | 500 GP | Kazanç +0.01x |
+| 🥉 Cup Podium | Haftalık Kupayı ilk 3'te bitir | | Kazanç +0.015x |
+| 🏆 Cup Champion | Haftalık Kupayı kazan | | Kazanç +0.02x |
+| 🔑 Key Collector | 3 araca sahip ol | 500 GP | Kazanç +0.005x |
+| 🧰 Full Garage | 5 araca sahip ol | 2.000 GP | Kazanç +0.01x |
+| 🌟 Showroom | 7 araca sahip ol | 5.000 GP | Kazanç +0.015x |
+| 🏛️ Ride Museum | 9 araca sahip ol | 15.000 GP | Kazanç +0.02x |
+
+Yalnızca kuşandığın rozet avantaj verir. Aracının avantajlarına eklenir ve yarışın sonucunu asla değiştirmez.

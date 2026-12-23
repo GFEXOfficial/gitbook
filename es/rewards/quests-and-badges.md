@@ -26,15 +26,21 @@ Reclámalas en la pestaña Premios. Las recompensas sin reclamar siguen disponib
 
 Desbloquea una insignia, reclámala para obtener GP de bono y equípala para mostrarla junto a tu nombre en las clasificaciones.
 
-| Insignia | Cómo desbloquearla | Recompensa |
-| --- | --- | --- |
-| 🎯 First Spark | Gana una carrera | 100 GP |
-| 🔥 Hot Hand | Gana 3 seguidas | 250 GP |
-| ⚡ Unstoppable | Gana 5 seguidas | 500 GP |
-| 👑 Gap King | Gana 10 seguidas | 1,500 GP |
-| 🏁 Centurion | Juega 100 carreras | 600 GP |
-| Garage Rider | Ten una moto mejorada | 300 GP |
-| Weekly Regular | Haz check-in 7 días seguidos | 400 GP |
-| High Roller | Usa 50,000 GP en carreras | 500 GP |
-| 🥉 Cup Podium | Termina en el top 3 de la Copa Semanal | |
-| 🏆 Cup Champion | Gana la Copa Semanal | |
+| Insignia | Cómo desbloquearla | Recompensa | Ventaja al equiparla |
+| --- | --- | --- | --- |
+| 🎯 First Spark | Gana una carrera | 100 GP | Reembolso +1%p |
+| 🔥 Hot Hand | Gana 3 seguidas | 250 GP | Tope del bono de racha +3% |
+| ⚡ Unstoppable | Gana 5 seguidas | 500 GP | Tope del bono de racha +5% |
+| 👑 Gap King | Gana 10 seguidas | 1,500 GP | Tope del bono de racha +10% |
+| 🏁 Centurion | Juega 100 carreras | 600 GP | Reembolso +3%p |
+| Garage Rider | Ten una moto mejorada | 300 GP | Victoria +0.005x |
+| Weekly Regular | Haz check-in 7 días seguidos | 400 GP | Reembolso +2%p |
+| Road Veteran | Usa 50,000 GP en carreras | 500 GP | Victoria +0.01x |
+| 🥉 Cup Podium | Termina en el top 3 de la Copa Semanal | | Victoria +0.015x |
+| 🏆 Cup Champion | Gana la Copa Semanal | | Victoria +0.02x |
+| 🔑 Key Collector | Ten 3 vehículos | 500 GP | Victoria +0.005x |
+| 🧰 Full Garage | Ten 5 vehículos | 2,000 GP | Victoria +0.01x |
+| 🌟 Showroom | Ten 7 vehículos | 5,000 GP | Victoria +0.015x |
+| 🏛️ Ride Museum | Ten 9 vehículos | 15,000 GP | Victoria +0.02x |
+
+Solo la insignia equipada da su ventaja. Se suma a las de tu vehículo y nunca cambia el resultado de una carrera.

@@ -37,3 +37,16 @@ GP đã dùng để mua xe sẽ bị loại bỏ vĩnh viễn khỏi trò chơi.
 Xe đặc biệt chỉ khác về diện mạo và âm thanh. Xe dùng ưu đãi của chiếc xe tốt nhất bạn đã mua trong cửa hàng, nên bạn không mất gì khi lái.
 
 Frost Runner là xe mùa đông. Xe được bán đến ngày 31 tháng 1 năm 2027 (UTC), và tuyết rơi trong cuộc đua khi bạn lái xe này. Khi đã có xe, bạn giữ xe mãi mãi.
+
+## Bộ sưu tập trong Garage
+
+Cyber Garage ở tab Thưởng hiển thị mọi chiếc xe bạn đã sưu tầm. Đạt mỗi mốc để nhận GP và một huy hiệu, mỗi mốc một lần. Xe tay ga ban đầu cũng được tính.
+
+| Số xe | Phần thưởng | Huy hiệu |
+| --- | --- | --- |
+| 3 | 500 GP | 🔑 Key Collector |
+| 5 | 2,000 GP | 🧰 Full Garage |
+| 7 | 5,000 GP | 🌟 Showroom |
+| 9 | 15,000 GP | 🏛️ Ride Museum |
+
+Bạn có thể hoàn thành bộ sưu tập mà không cần Champion Gold. Mỗi huy hiệu còn có một ưu đãi nhỏ: xem [Nhiệm vụ hằng ngày và huy hiệu](../rewards/quests-and-badges.md).

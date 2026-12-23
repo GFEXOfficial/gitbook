@@ -26,15 +26,21 @@ Nhận thưởng trên tab Thưởng. Phần thưởng chưa nhận vẫn còn t
 
 Mở khóa huy hiệu, nhận để lấy GP thưởng, sau đó trang bị một huy hiệu để hiển thị cạnh tên bạn trên bảng xếp hạng.
 
-| Huy hiệu | Cách mở khóa | Phần thưởng |
-| --- | --- | --- |
-| 🎯 First Spark | Thắng một cuộc đua | 100 GP |
-| 🔥 Hot Hand | Thắng 3 lần liên tiếp | 250 GP |
-| ⚡ Unstoppable | Thắng 5 lần liên tiếp | 500 GP |
-| 👑 Gap King | Thắng 10 lần liên tiếp | 1,500 GP |
-| 🏁 Centurion | Chơi 100 cuộc đua | 600 GP |
-| Garage Rider | Sở hữu một xe nâng cấp | 300 GP |
-| Weekly Regular | Điểm danh 7 ngày liên tiếp | 400 GP |
-| High Roller | Dùng 50,000 GP trong các cuộc đua | 500 GP |
-| 🥉 Cup Podium | Về top 3 trong Cúp Tuần | |
-| 🏆 Cup Champion | Vô địch Cúp Tuần | |
+| Huy hiệu | Cách mở khóa | Phần thưởng | Ưu đãi khi trang bị |
+| --- | --- | --- | --- |
+| 🎯 First Spark | Thắng một cuộc đua | 100 GP | Hoàn +1%p |
+| 🔥 Hot Hand | Thắng 3 lần liên tiếp | 250 GP | Trần thưởng chuỗi +3% |
+| ⚡ Unstoppable | Thắng 5 lần liên tiếp | 500 GP | Trần thưởng chuỗi +5% |
+| 👑 Gap King | Thắng 10 lần liên tiếp | 1,500 GP | Trần thưởng chuỗi +10% |
+| 🏁 Centurion | Chơi 100 cuộc đua | 600 GP | Hoàn +3%p |
+| Garage Rider | Sở hữu một xe nâng cấp | 300 GP | Thắng +0.005x |
+| Weekly Regular | Điểm danh 7 ngày liên tiếp | 400 GP | Hoàn +2%p |
+| Road Veteran | Dùng 50,000 GP trong các cuộc đua | 500 GP | Thắng +0.01x |
+| 🥉 Cup Podium | Về top 3 trong Cúp Tuần | | Thắng +0.015x |
+| 🏆 Cup Champion | Vô địch Cúp Tuần | | Thắng +0.02x |
+| 🔑 Key Collector | Sở hữu 3 xe | 500 GP | Thắng +0.005x |
+| 🧰 Full Garage | Sở hữu 5 xe | 2,000 GP | Thắng +0.01x |
+| 🌟 Showroom | Sở hữu 7 xe | 5,000 GP | Thắng +0.015x |
+| 🏛️ Ride Museum | Sở hữu 9 xe | 15,000 GP | Thắng +0.02x |
+
+Chỉ huy hiệu đang trang bị mới có ưu đãi. Ưu đãi được cộng thêm vào ưu đãi của xe và không bao giờ thay đổi kết quả cuộc đua.

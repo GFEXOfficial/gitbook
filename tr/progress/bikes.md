@@ -37,3 +37,16 @@ Motorlara harcanan GP oyundan kalıcı olarak çıkarılır. Satın aldığın h
 Özel araçların farkı yalnızca görünüm ve sestir. Mağazadan aldığın en iyi motorun avantajlarını kullanırlar, bu yüzden onları sürerken hiçbir şey kaybetmezsin.
 
 Frost Runner bir kış aracıdır. 31 Ocak 2027'ye kadar (UTC) satılır ve onu sürerken yarışta kar yağar. Bir kez sahip olduğunda sende kalır.
+
+## Garaj albümü
+
+Ödüller sekmesindeki Siber Garaj, topladığın tüm araçları gösterir. Her adıma ulaştığında bir kez GP ve bir rozet alabilirsin. Başlangıç scooterı da sayılır.
+
+| Araç | Ödül | Rozet |
+| --- | --- | --- |
+| 3 | 500 GP | 🔑 Key Collector |
+| 5 | 2.000 GP | 🧰 Full Garage |
+| 7 | 5.000 GP | 🌟 Showroom |
+| 9 | 15.000 GP | 🏛️ Ride Museum |
+
+Albümü Champion Gold olmadan da tamamlayabilirsin. Her rozetin küçük bir avantajı da var: bkz. [Günlük görevler ve rozetler](../rewards/quests-and-badges.md).

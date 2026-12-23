@@ -37,3 +37,16 @@ GP yang dipakai untuk membeli motor dihapus dari game secara permanen. Kamu teta
 Kendaraan spesial hanya berbeda tampilan dan suaranya. Kendaraan ini memakai perk motor toko terbaik yang kamu miliki, jadi kamu tidak kehilangan apa pun.
 
 Frost Runner adalah kendaraan musim dingin. Dijual hingga 31 Januari 2027 (UTC), dan salju turun di balapan saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.
+
+## Album garasi
+
+Cyber Garage di tab Hadiah menampilkan semua kendaraan yang sudah kamu kumpulkan. Capai tiap tahap untuk mengklaim GP dan lencana, masing-masing sekali. Skuter awal ikut dihitung.
+
+| Kendaraan | Hadiah | Lencana |
+| --- | --- | --- |
+| 3 | 500 GP | 🔑 Key Collector |
+| 5 | 2,000 GP | 🧰 Full Garage |
+| 7 | 5,000 GP | 🌟 Showroom |
+| 9 | 15,000 GP | 🏛️ Ride Museum |
+
+Album bisa diselesaikan tanpa Champion Gold. Setiap lencana juga punya bonus kecil: lihat [Misi Harian dan lencana](../rewards/quests-and-badges.md).

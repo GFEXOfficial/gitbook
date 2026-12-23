@@ -37,3 +37,16 @@ GP spent on bikes is removed from the game for good. You keep every bike you buy
 Special rides are about looks and sound. They use the perks of the best shop bike you own, so you lose nothing by riding them.
 
 The Frost Runner is a winter ride. It is sold until 31 January 2027 (UTC), and snow falls in the race while you ride it. Once you own it, you keep it.
+
+## Garage album
+
+The Garage on the Rewards tab shows every ride you have collected. Reach a step to claim GP and a badge, once each. The starter scooter counts.
+
+| Rides | Reward | Badge |
+| --- | --- | --- |
+| 3 | 500 GP | 🔑 Key Collector |
+| 5 | 2,000 GP | 🧰 Full Garage |
+| 7 | 5,000 GP | 🌟 Showroom |
+| 9 | 15,000 GP | 🏛️ Ride Museum |
+
+You can finish the album without the Champion Gold. Each badge also has a small perk: see [Daily quests and badges](../rewards/quests-and-badges.md).
