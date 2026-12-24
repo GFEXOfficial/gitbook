@@ -39,7 +39,7 @@ Special rides are about looks and sound. They use the perks of the best shop bik
 
 The Frost Runner is a winter ride. It is sold until 31 January 2027 (UTC), and snow falls in the race while you ride it. Once you own it, you keep it.
 
-The Santa Sleigh is a holiday special, sold until 31 December 2026 (UTC). Two reindeer pull it over the road at a gallop, with hoofbeats instead of an engine, and snow falls while you ride. Once you own it, you keep it.
+The Santa Sleigh is a holiday special, sold until 31 December 2026 (UTC). Two reindeer pull it over the road at a gallop, with hoofbeats instead of an engine, and snow falls while you ride. Once you own it, you keep it. Christmas music plays while it is equipped.
 
 ## Garage album
 

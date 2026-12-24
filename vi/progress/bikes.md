@@ -39,7 +39,7 @@ Xe đặc biệt chỉ khác về diện mạo và âm thanh. Xe dùng ưu đãi
 
 Frost Runner là xe mùa đông. Xe được bán đến ngày 31 tháng 1 năm 2027 (UTC), và tuyết rơi trong cuộc đua khi bạn lái xe này. Khi đã có xe, bạn giữ xe mãi mãi.
 
-Santa Sleigh là xe đặc biệt dịp lễ, được bán đến hết ngày 31 tháng 12 năm 2026 (UTC). Hai chú tuần lộc kéo xe trong tiếng vó phi, và tuyết rơi khi bạn lái. Khi đã có xe, bạn giữ xe mãi mãi.
+Santa Sleigh là xe đặc biệt dịp lễ, được bán đến hết ngày 31 tháng 12 năm 2026 (UTC). Hai chú tuần lộc kéo xe trong tiếng vó phi, và tuyết rơi khi bạn lái. Khi đã có xe, bạn giữ xe mãi mãi. Nhạc Giáng sinh vang lên khi bạn dùng xe này.
 
 ## Bộ sưu tập trong Garage
 

@@ -39,7 +39,7 @@ Motorlara harcanan GP oyundan kalıcı olarak çıkarılır. Satın aldığın h
 
 Frost Runner bir kış aracıdır. 31 Ocak 2027'ye kadar (UTC) satılır ve onu sürerken yarışta kar yağar. Bir kez sahip olduğunda sende kalır.
 
-Santa Sleigh yılbaşına özeldir ve 31 Aralık 2026'ya kadar (UTC) satılır. İki ren geyiği onu nal sesleriyle çeker ve sen sürerken kar yağar. Bir kez sahip olduğunda sende kalır.
+Santa Sleigh yılbaşına özeldir ve 31 Aralık 2026'ya kadar (UTC) satılır. İki ren geyiği onu nal sesleriyle çeker ve sen sürerken kar yağar. Bir kez sahip olduğunda sende kalır. Kuşandığın sürece Noel müziği çalar.
 
 ## Garaj albümü
 

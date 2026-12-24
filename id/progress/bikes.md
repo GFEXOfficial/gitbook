@@ -39,7 +39,7 @@ Kendaraan spesial hanya berbeda tampilan dan suaranya. Kendaraan ini memakai per
 
 Frost Runner adalah kendaraan musim dingin. Dijual hingga 31 Januari 2027 (UTC), dan salju turun di balapan saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.
 
-Santa Sleigh adalah edisi spesial liburan, dijual hingga 31 Desember 2026 (UTC). Dua rusa kutub menariknya dengan derap kaki, dan salju turun saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.
+Santa Sleigh adalah edisi spesial liburan, dijual hingga 31 Desember 2026 (UTC). Dua rusa kutub menariknya dengan derap kaki, dan salju turun saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu. Musik Natal diputar selama kendaraan ini dipakai.
 
 ## Album garasi
 

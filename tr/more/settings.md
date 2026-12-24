@@ -8,10 +8,10 @@ Uygulamanın üst kısmındaki dil düğmesine dokun. GAP PULSE şu dillerde kul
 
 **Profil** sekmesine git ve adının yanındaki kalem simgesine dokun. Takma adlar 2 ile 16 karakter uzunluğundadır ve liderlik tablolarında herkese gösterilir.
 
-## Günlük Hatırlatma
+## Bot Hatırlatmaları
 
-Giriş serin ve Kupa ödüllerin hakkında @GapPulseBot'tan mesaj almak için **Ödüller** sekmesindeki **Günlük Hatırlatma** seçeneğini aç. Uygulama dilinde günde en fazla bir mesaj gönderir. Aynı anahtardan istediğin zaman kapatabilirsin.
+Giriş serin, Kupa ödüllerin ve galibiyet serini yakalayan arkadaşların hakkında @GapPulseBot'tan mesaj almak için **Ödüller** sekmesindeki **Bot Hatırlatmaları** seçeneğini aç. Bot, uygulama dilinde günde en fazla iki mesaj gönderir. Aynı anahtardan istediğin zaman kapatabilirsin.
 
-## Ses
+## Ses ve müzik
 
-Yarışlar sırasında motor sesleri ve müzik çalar. Kapatmak için uygulamanın üst kısmındaki ses düğmesini kullan.
+Uygulamanın üst kısmında birbirinden bağımsız iki düğme vardır. **Nota** düğmesi müziği, **hoparlör** düğmesi motor seslerini ve efektleri açıp kapatır. Yarış sırasında müzik kısılır. Santa Sleigh'i kuşandığında müzik bir Noel ezgisine dönüşür.

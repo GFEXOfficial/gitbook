@@ -8,10 +8,10 @@ Nhấn nút ngôn ngữ ở phía trên ứng dụng. GAP PULSE hỗ trợ Engli
 
 Vào tab **Hồ sơ** và nhấn biểu tượng cây bút bên cạnh tên của bạn. Biệt danh dài từ 2 đến 16 ký tự và được hiển thị cho mọi người trên bảng xếp hạng.
 
-## Nhắc nhở hằng ngày
+## Nhắc nhở từ bot
 
-Bật **Nhắc nhở hằng ngày** trên tab Thưởng để nhận tin nhắn từ @GapPulseBot về chuỗi điểm danh và giải Cúp của bạn. Hệ thống gửi tối đa một tin nhắn mỗi ngày, theo ngôn ngữ ứng dụng của bạn. Bạn có thể tắt bất cứ lúc nào ngay tại cùng nút gạt đó.
+Bật **Nhắc nhở từ bot** trên tab Thưởng để nhận tin nhắn từ @GapPulseBot về chuỗi điểm danh, giải Cúp và bạn bè đạt chuỗi thắng của bạn. Bot gửi tối đa hai tin nhắn mỗi ngày, theo ngôn ngữ ứng dụng của bạn. Bạn có thể tắt bất cứ lúc nào ngay tại cùng nút gạt đó.
 
-## Âm thanh
+## Âm thanh và nhạc nền
 
-Tiếng động cơ và nhạc nền phát trong các cuộc đua. Dùng nút âm thanh ở phía trên ứng dụng để tắt chúng.
+Phía trên ứng dụng có hai nút riêng. Nút **nốt nhạc** bật hoặc tắt nhạc nền, còn nút **loa** bật hoặc tắt tiếng động cơ và hiệu ứng. Nhạc sẽ nhỏ hơn trong lúc đua. Khi bạn dùng Santa Sleigh, nhạc nền sẽ chuyển sang giai điệu Giáng sinh.

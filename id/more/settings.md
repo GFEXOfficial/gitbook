@@ -8,10 +8,10 @@ Ketuk tombol bahasa di bagian atas aplikasi. GAP PULSE tersedia dalam English, Ð
 
 Buka tab **Profil** lalu ketuk ikon pensil di samping namamu. Nama panggilan terdiri dari 2 hingga 16 karakter dan ditampilkan kepada semua orang di papan peringkat.
 
-## Pengingat Harian
+## Pengingat Bot
 
-Aktifkan **Pengingat Harian** di tab Hadiah untuk menerima pesan dari @GapPulseBot tentang check-in beruntun dan hadiah Piala. Fitur ini mengirim paling banyak satu pesan per hari, dalam bahasa aplikasimu. Nonaktifkan kapan saja melalui tombol yang sama.
+Aktifkan **Pengingat Bot** di tab Hadiah untuk menerima pesan dari @GapPulseBot tentang check-in beruntun, hadiah Piala, dan teman yang menyamai kemenangan beruntunmu. Bot mengirim paling banyak dua pesan per hari, dalam bahasa aplikasimu. Nonaktifkan kapan saja melalui tombol yang sama.
 
-## Suara
+## Suara dan musik
 
-Suara mesin dan musik diputar selama balapan. Gunakan tombol suara di bagian atas aplikasi untuk mematikannya.
+Ada dua tombol terpisah di bagian atas aplikasi. Tombol **not musik** menyalakan atau mematikan musik, dan tombol **speaker** mengatur suara mesin dan efek. Musik menjadi lebih pelan selama balapan. Pakai Santa Sleigh dan musiknya berganti menjadi lagu Natal.

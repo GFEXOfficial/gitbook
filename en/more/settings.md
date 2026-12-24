@@ -8,10 +8,10 @@ Tap the language button at the top of the app. GAP PULSE is available in English
 
 Go to the **Profile** tab and tap the pencil next to your name. Nicknames are 2 to 16 characters and are shown to everyone on the leaderboards.
 
-## Daily reminder
+## Bot Reminders
 
-Turn on **Daily Reminder** on the Rewards tab to get a message from @GapPulseBot about your check-in streak and Cup prizes. It sends at most one message a day, in your app language. Turn it off at any time on the same switch.
+Turn on **Bot Reminders** on the Rewards tab to get messages from @GapPulseBot about your check-in streak, Cup prizes and friends who match your win streak. The bot sends at most two messages a day, in your app language. Turn it off at any time on the same switch.
 
-## Sound
+## Sound and music
 
-Engine sounds and music play during races. Use the sound button at the top of the app to turn them off.
+Two buttons at the top of the app work separately. The **note** button turns the music on or off, and the **speaker** button does the same for engine sounds and effects. The music gets quieter during a race. Equip the Santa Sleigh and the music changes to a Christmas tune.
