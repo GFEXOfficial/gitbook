@@ -39,7 +39,7 @@ Los vehículos especiales solo cambian el aspecto y el sonido. Usan las ventajas
 
 La Frost Runner es un vehículo de invierno. Se vende hasta el 31 de enero de 2027 (UTC), y nieva en la carrera mientras la usas. Cuando la tienes, es tuya para siempre.
 
-El Santa Sleigh es un especial navideño que se vende hasta el 31 de diciembre de 2026 (UTC). Dos renos tiran de él al son de los cascabeles, y nieva mientras lo usas. Cuando lo tienes, es tuyo para siempre.
+El Santa Sleigh es un especial navideño que se vende hasta el 31 de diciembre de 2026 (UTC). Dos renos tiran de él al galope, y nieva mientras lo usas. Cuando lo tienes, es tuyo para siempre.
 
 ## Álbum del garaje
 
@@ -53,3 +53,16 @@ El Cyber Garage de la pestaña Premios muestra todos los vehículos que has reun
 | 9 | 15,000 GP | 🏛️ Ride Museum |
 
 Puedes completar el álbum sin la Champion Gold. Cada insignia tiene además una pequeña ventaja: consulta [Misiones diarias e insignias](../rewards/quests-and-badges.md).
+
+## Tienda de estilo
+
+La Tienda de estilo está en la pestaña Premios, debajo del garaje. El estilo solo cambia el aspecto de tu vehículo. No cambia el resultado ni los GP de la carrera.
+
+| Tipo | Qué hace | Artículos |
+| --- | --- | --- |
+| Llamas | Llamas de escape más grandes y de otro color | Green Fire 1,500 GP · Violet Fire 2,500 GP · Ice Fire 4,000 GP · Rainbow Fire 12,000 GP |
+| Neón | Un anillo de luz en la carretera, bajo tu vehículo | Red Neon 2,000 GP · Blue Neon 2,000 GP · Gold Neon 6,000 GP · Rainbow Neon 15,000 GP |
+| Emblema | Un emblema en la espalda del piloto o detrás del vehículo | Star 1,500 GP · Lightning 2,500 GP · Skull 5,000 GP · Crown 10,000 GP |
+| Victoria | Una breve celebración cuando ganas | Confetti 3,000 GP · Hearts 4,000 GP · Fireworks 8,000 GP · Gold Rain 14,000 GP |
+
+Toca un artículo para probarlo antes de comprarlo. Puedes llevar uno de cada tipo a la vez, en cualquier vehículo, y quitarlo cuando quieras. Cuando lo compras, es tuyo para siempre.

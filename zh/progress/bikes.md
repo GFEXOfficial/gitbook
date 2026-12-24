@@ -39,7 +39,7 @@
 
 Frost Runner 是冬季座驾，出售至 2027 年 1 月 31 日（UTC）。驾驶它时，比赛中会下雪。一旦拥有，便永久属于你。
 
-Santa Sleigh 是节日限定座驾，出售至 2026 年 12 月 31 日（UTC）。两只驯鹿伴着铃声拉动雪橇，驾驶时会下雪。一旦拥有，便永久属于你。
+Santa Sleigh 是节日限定座驾，出售至 2026 年 12 月 31 日（UTC）。两只驯鹿伴着蹄声拉动雪橇，驾驶时会下雪。一旦拥有，便永久属于你。
 
 ## 车库图鉴
 
@@ -53,3 +53,16 @@ Santa Sleigh 是节日限定座驾，出售至 2026 年 12 月 31 日（UTC）�
 | 9 | 15,000 GP | 🏛️ Ride Museum |
 
 没有 Champion Gold 也能完成图鉴。每枚徽章还有小幅加成，详见[每日任务与徽章](../rewards/quests-and-badges.md)。
+
+## 造型商店
+
+造型商店位于“奖励”页面的车库下方。造型只改变座驾的外观，不影响比赛结果和 GP。
+
+| 类型 | 效果 | 物品 |
+| --- | --- | --- |
+| 尾焰 | 更大的彩色排气火焰 | Green Fire 1,500 GP · Violet Fire 2,500 GP · Ice Fire 4,000 GP · Rainbow Fire 12,000 GP |
+| 霓虹 | 座驾下方路面上的光环 | Red Neon 2,000 GP · Blue Neon 2,000 GP · Gold Neon 6,000 GP · Rainbow Neon 15,000 GP |
+| 背部图案 | 显示在车手背部或车尾的图案 | Star 1,500 GP · Lightning 2,500 GP · Skull 5,000 GP · Crown 10,000 GP |
+| 胜利特效 | 获胜时的简短庆祝动画 | Confetti 3,000 GP · Hearts 4,000 GP · Fireworks 8,000 GP · Gold Rain 14,000 GP |
+
+购买前，点击物品即可试穿。每种类型可同时使用一件，适用于任何座驾，并可随时卸下。购买后永久属于你。

@@ -39,7 +39,7 @@ Motorlara harcanan GP oyundan kalıcı olarak çıkarılır. Satın aldığın h
 
 Frost Runner bir kış aracıdır. 31 Ocak 2027'ye kadar (UTC) satılır ve onu sürerken yarışta kar yağar. Bir kez sahip olduğunda sende kalır.
 
-Santa Sleigh yılbaşına özeldir ve 31 Aralık 2026'ya kadar (UTC) satılır. İki ren geyiği onu çan sesleriyle çeker ve sen sürerken kar yağar. Bir kez sahip olduğunda sende kalır.
+Santa Sleigh yılbaşına özeldir ve 31 Aralık 2026'ya kadar (UTC) satılır. İki ren geyiği onu nal sesleriyle çeker ve sen sürerken kar yağar. Bir kez sahip olduğunda sende kalır.
 
 ## Garaj albümü
 
@@ -53,3 +53,16 @@ Santa Sleigh yılbaşına özeldir ve 31 Aralık 2026'ya kadar (UTC) satılır. 
 | 9 | 15.000 GP | 🏛️ Ride Museum |
 
 Albümü Champion Gold olmadan da tamamlayabilirsin. Her rozetin küçük bir avantajı da var: bkz. [Günlük görevler ve rozetler](../rewards/quests-and-badges.md).
+
+## Stil Mağazası
+
+Stil Mağazası, Ödüller sekmesinde Garajın altındadır. Stiller yalnızca aracının görünümünü değiştirir. Yarışın sonucunu ve GP miktarını değiştirmez.
+
+| Tür | Ne yapar | Ürünler |
+| --- | --- | --- |
+| Alev | Yeni renkte, daha büyük egzoz alevi | Green Fire 1.500 GP · Violet Fire 2.500 GP · Ice Fire 4.000 GP · Rainbow Fire 12.000 GP |
+| Neon | Aracının altında, yolda bir ışık halkası | Red Neon 2.000 GP · Blue Neon 2.000 GP · Gold Neon 6.000 GP · Rainbow Neon 15.000 GP |
+| Sırt arması | Sürücünün sırtında veya aracın arkasında bir arma | Star 1.500 GP · Lightning 2.500 GP · Skull 5.000 GP · Crown 10.000 GP |
+| Zafer efekti | Kazandığında kısa bir kutlama | Confetti 3.000 GP · Hearts 4.000 GP · Fireworks 8.000 GP · Gold Rain 14.000 GP |
+
+Satın almadan önce denemek için bir ürüne dokun. Her türden bir ürünü aynı anda, her araçta kullanabilir ve istediğin zaman çıkarabilirsin. Satın aldığın ürün sende kalır.

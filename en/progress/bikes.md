@@ -39,7 +39,7 @@ Special rides are about looks and sound. They use the perks of the best shop bik
 
 The Frost Runner is a winter ride. It is sold until 31 January 2027 (UTC), and snow falls in the race while you ride it. Once you own it, you keep it.
 
-The Santa Sleigh is a holiday special, sold until 31 December 2026 (UTC). Two reindeer pull it over the road with bells ringing, and snow falls while you ride. Once you own it, you keep it.
+The Santa Sleigh is a holiday special, sold until 31 December 2026 (UTC). Two reindeer pull it over the road at a gallop, with hoofbeats instead of an engine, and snow falls while you ride. Once you own it, you keep it.
 
 ## Garage album
 
@@ -53,3 +53,16 @@ The Garage on the Rewards tab shows every ride you have collected. Reach a step 
 | 9 | 15,000 GP | 🏛️ Ride Museum |
 
 You can finish the album without the Champion Gold. Each badge also has a small perk: see [Daily quests and badges](../rewards/quests-and-badges.md).
+
+## Style Shop
+
+The Style Shop is on the Rewards tab, under the Garage. Styles change only how your ride looks. They never change the result or the GP of a race.
+
+| Type | What it does | Items |
+| --- | --- | --- |
+| Flames | Bigger exhaust flames in a new colour | Green Fire 1,500 GP · Violet Fire 2,500 GP · Ice Fire 4,000 GP · Rainbow Fire 12,000 GP |
+| Neon | A ring of light on the road under your ride | Red Neon 2,000 GP · Blue Neon 2,000 GP · Gold Neon 6,000 GP · Rainbow Neon 15,000 GP |
+| Back mark | A mark on the rider’s back, or on the back of the vehicle | Star 1,500 GP · Lightning 2,500 GP · Skull 5,000 GP · Crown 10,000 GP |
+| Win effect | A short celebration when you win | Confetti 3,000 GP · Hearts 4,000 GP · Fireworks 8,000 GP · Gold Rain 14,000 GP |
+
+Tap an item to try it on before you buy it. You can wear one item of each type at the same time, on any ride, and take it off whenever you like. Once you own an item, you keep it.

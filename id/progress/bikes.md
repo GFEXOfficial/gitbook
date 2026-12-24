@@ -39,7 +39,7 @@ Kendaraan spesial hanya berbeda tampilan dan suaranya. Kendaraan ini memakai per
 
 Frost Runner adalah kendaraan musim dingin. Dijual hingga 31 Januari 2027 (UTC), dan salju turun di balapan saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.
 
-Santa Sleigh adalah edisi spesial liburan, dijual hingga 31 Desember 2026 (UTC). Dua rusa kutub menariknya dengan bunyi lonceng, dan salju turun saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.
+Santa Sleigh adalah edisi spesial liburan, dijual hingga 31 Desember 2026 (UTC). Dua rusa kutub menariknya dengan derap kaki, dan salju turun saat kamu mengendarainya. Setelah dimiliki, kendaraan ini tetap milikmu.
 
 ## Album garasi
 
@@ -53,3 +53,16 @@ Cyber Garage di tab Hadiah menampilkan semua kendaraan yang sudah kamu kumpulkan
 | 9 | 15,000 GP | 🏛️ Ride Museum |
 
 Album bisa diselesaikan tanpa Champion Gold. Setiap lencana juga punya bonus kecil: lihat [Misi Harian dan lencana](../rewards/quests-and-badges.md).
+
+## Toko Gaya
+
+Toko Gaya ada di tab Hadiah, di bawah Garage. Gaya hanya mengubah tampilan kendaraanmu. Hasil balapan dan GP tidak berubah.
+
+| Jenis | Fungsinya | Item |
+| --- | --- | --- |
+| Api | Api knalpot lebih besar dengan warna baru | Green Fire 1,500 GP · Violet Fire 2,500 GP · Ice Fire 4,000 GP · Rainbow Fire 12,000 GP |
+| Neon | Lingkaran cahaya di jalan di bawah kendaraanmu | Red Neon 2,000 GP · Blue Neon 2,000 GP · Gold Neon 6,000 GP · Rainbow Neon 15,000 GP |
+| Lambang | Lambang di punggung pembalap, atau di belakang kendaraan | Star 1,500 GP · Lightning 2,500 GP · Skull 5,000 GP · Crown 10,000 GP |
+| Efek menang | Perayaan singkat saat kamu menang | Confetti 3,000 GP · Hearts 4,000 GP · Fireworks 8,000 GP · Gold Rain 14,000 GP |
+
+Ketuk item untuk mencobanya sebelum membeli. Kamu bisa memakai satu item dari tiap jenis sekaligus, di kendaraan apa pun, dan melepasnya kapan saja. Setelah dimiliki, item tetap milikmu.

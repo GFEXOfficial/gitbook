@@ -39,7 +39,7 @@ Xe đặc biệt chỉ khác về diện mạo và âm thanh. Xe dùng ưu đãi
 
 Frost Runner là xe mùa đông. Xe được bán đến ngày 31 tháng 1 năm 2027 (UTC), và tuyết rơi trong cuộc đua khi bạn lái xe này. Khi đã có xe, bạn giữ xe mãi mãi.
 
-Santa Sleigh là xe đặc biệt dịp lễ, được bán đến hết ngày 31 tháng 12 năm 2026 (UTC). Hai chú tuần lộc kéo xe trong tiếng chuông, và tuyết rơi khi bạn lái. Khi đã có xe, bạn giữ xe mãi mãi.
+Santa Sleigh là xe đặc biệt dịp lễ, được bán đến hết ngày 31 tháng 12 năm 2026 (UTC). Hai chú tuần lộc kéo xe trong tiếng vó phi, và tuyết rơi khi bạn lái. Khi đã có xe, bạn giữ xe mãi mãi.
 
 ## Bộ sưu tập trong Garage
 
@@ -53,3 +53,16 @@ Cyber Garage ở tab Thưởng hiển thị mọi chiếc xe bạn đã sưu t�
 | 9 | 15,000 GP | 🏛️ Ride Museum |
 
 Bạn có thể hoàn thành bộ sưu tập mà không cần Champion Gold. Mỗi huy hiệu còn có một ưu đãi nhỏ: xem [Nhiệm vụ hằng ngày và huy hiệu](../rewards/quests-and-badges.md).
+
+## Cửa hàng phong cách
+
+Cửa hàng phong cách nằm ở tab Thưởng, bên dưới Garage. Phong cách chỉ đổi vẻ ngoài của xe. Kết quả cuộc đua và GP không thay đổi.
+
+| Loại | Tác dụng | Vật phẩm |
+| --- | --- | --- |
+| Lửa | Lửa ống xả lớn hơn với màu mới | Green Fire 1,500 GP · Violet Fire 2,500 GP · Ice Fire 4,000 GP · Rainbow Fire 12,000 GP |
+| Neon | Vòng sáng trên đường bên dưới xe | Red Neon 2,000 GP · Blue Neon 2,000 GP · Gold Neon 6,000 GP · Rainbow Neon 15,000 GP |
+| Huy hiệu lưng | Huy hiệu trên lưng tay đua hoặc phía sau xe | Star 1,500 GP · Lightning 2,500 GP · Skull 5,000 GP · Crown 10,000 GP |
+| Hiệu ứng thắng | Màn ăn mừng ngắn khi bạn thắng | Confetti 3,000 GP · Hearts 4,000 GP · Fireworks 8,000 GP · Gold Rain 14,000 GP |
+
+Chạm vào vật phẩm để thử trước khi mua. Bạn có thể dùng cùng lúc một vật phẩm mỗi loại, trên mọi xe, và tháo ra bất cứ lúc nào. Khi đã mua, bạn giữ vật phẩm mãi mãi.
