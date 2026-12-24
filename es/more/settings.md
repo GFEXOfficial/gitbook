@@ -12,6 +12,12 @@ Ve a la pestaña **Perfil** y toca el lápiz junto a tu nombre. Los apodos tiene
 
 Activa **Avisos del bot** en la pestaña Premios para recibir mensajes de @GapPulseBot sobre tu racha de check-in, los premios de la Copa y los amigos que igualan tu racha de victorias. El bot envía como máximo dos mensajes al día, en el idioma de tu app. Puedes desactivarlos en cualquier momento con el mismo interruptor.
 
+## Noticias del juego
+
+Activa **Noticias del juego** en la pestaña Premios para que @GapPulseBot te cuente los vehículos nuevos y las grandes novedades. Es independiente de los Avisos del bot y envía como máximo un mensaje por semana.
+
+Envía `/stop` en el chat del bot para desactivar tanto los avisos como las noticias.
+
 ## Sonido y música
 
 En la parte superior de la app hay dos botones independientes. El de la **nota** activa o desactiva la música, y el del **altavoz**, los motores y los efectos. La música baja de volumen durante la carrera. Equipa el Santa Sleigh y sonará una melodía navideña.

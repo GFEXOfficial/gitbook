@@ -12,6 +12,12 @@ Buka tab **Profil** lalu ketuk ikon pensil di samping namamu. Nama panggilan ter
 
 Aktifkan **Pengingat Bot** di tab Hadiah untuk menerima pesan dari @GapPulseBot tentang check-in beruntun, hadiah Piala, dan teman yang menyamai kemenangan beruntunmu. Bot mengirim paling banyak dua pesan per hari, dalam bahasa aplikasimu. Nonaktifkan kapan saja melalui tombol yang sama.
 
+## Berita Game
+
+Aktifkan **Berita Game** di tab Hadiah untuk menerima kabar dari @GapPulseBot tentang kendaraan baru dan pembaruan besar. Pengaturan ini terpisah dari Pengingat Bot dan mengirim paling banyak satu pesan per minggu.
+
+Kirim `/stop` di chat bot untuk mematikan pengingat dan berita sekaligus.
+
 ## Suara dan musik
 
 Ada dua tombol terpisah di bagian atas aplikasi. Tombol **not musik** menyalakan atau mematikan musik, dan tombol **speaker** mengatur suara mesin dan efek. Musik menjadi lebih pelan selama balapan. Pakai Santa Sleigh dan musiknya berganti menjadi lagu Natal.

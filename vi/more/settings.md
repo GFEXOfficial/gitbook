@@ -12,6 +12,12 @@ Vào tab **Hồ sơ** và nhấn biểu tượng cây bút bên cạnh tên củ
 
 Bật **Nhắc nhở từ bot** trên tab Thưởng để nhận tin nhắn từ @GapPulseBot về chuỗi điểm danh, giải Cúp và bạn bè đạt chuỗi thắng của bạn. Bot gửi tối đa hai tin nhắn mỗi ngày, theo ngôn ngữ ứng dụng của bạn. Bạn có thể tắt bất cứ lúc nào ngay tại cùng nút gạt đó.
 
+## Tin tức trò chơi
+
+Bật **Tin tức trò chơi** trên tab Thưởng để nhận tin từ @GapPulseBot về xe mới và các bản cập nhật lớn. Mục này tách riêng với Nhắc nhở từ bot và gửi tối đa một tin nhắn mỗi tuần.
+
+Gửi `/stop` trong khung chat với bot để tắt cả nhắc nhở và tin tức.
+
 ## Âm thanh và nhạc nền
 
 Phía trên ứng dụng có hai nút riêng. Nút **nốt nhạc** bật hoặc tắt nhạc nền, còn nút **loa** bật hoặc tắt tiếng động cơ và hiệu ứng. Nhạc sẽ nhỏ hơn trong lúc đua. Khi bạn dùng Santa Sleigh, nhạc nền sẽ chuyển sang giai điệu Giáng sinh.
