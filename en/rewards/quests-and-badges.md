@@ -42,5 +42,6 @@ Unlock a badge, claim it for bonus GP, then equip one to show it next to your na
 | 🧰 Full Garage | Own 5 rides | 2,000 GP | Win +0.01x |
 | 🌟 Showroom | Own 7 rides | 5,000 GP | Win +0.015x |
 | 🏛️ Ride Museum | Own 9 rides | 15,000 GP | Win +0.02x |
+| 🎄 Holiday 2026 | Claim the Christmas gift, until 31 December 2026 | | Win +0.005x |
 
 Only the badge you have equipped gives its perk. It adds to the perks of your ride, and it never changes who wins a race.

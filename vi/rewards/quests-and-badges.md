@@ -42,5 +42,6 @@ Mở khóa huy hiệu, nhận để lấy GP thưởng, sau đó trang bị mộ
 | 🧰 Full Garage | Sở hữu 5 xe | 2,000 GP | Thắng +0.01x |
 | 🌟 Showroom | Sở hữu 7 xe | 5,000 GP | Thắng +0.015x |
 | 🏛️ Ride Museum | Sở hữu 9 xe | 15,000 GP | Thắng +0.02x |
+| 🎄 Holiday 2026 | Nhận quà Giáng sinh, đến hết ngày 31 tháng 12 năm 2026 | | Thắng +0.005x |
 
 Chỉ huy hiệu đang trang bị mới có ưu đãi. Ưu đãi được cộng thêm vào ưu đãi của xe và không bao giờ thay đổi kết quả cuộc đua.

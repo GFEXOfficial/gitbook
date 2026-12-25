@@ -5,6 +5,7 @@ Hay muchas formas de conseguir GP sin pagar nada.
 | Recompensa | GP | Frecuencia |
 | --- | --- | --- |
 | Bono de bienvenida | 1,000 | Una vez, cuando abres la app por primera vez |
+| Regalo de Navidad | 1,225 | Una vez, hasta el 31 de diciembre de 2026. Consulta Evento Navidad 2026 más abajo |
 | Check-in diario | 500 a 3,000 | Una vez al día. Crece durante 7 días y los niveles más altos reciben más |
 | Ver anuncio | 250 | Hasta 5 veces al día, con 30 segundos de separación |
 | Compartir una victoria | 300 | Hasta 3 veces al día. Tras una victoria especial, toca Compartir en el aviso que aparece. Cada victoria cuenta una vez |
@@ -36,3 +37,11 @@ Cada check-in da la recompensa de tu nivel (500 a 1,500 GP) más el bono de ese 
 Después del día 7 empieza una tarjeta nueva en el día 1. Puedes tener hasta 3 escudos; si ya tienes 3, el día 7 solo da GP.
 
 **Cada tarjeta perdona un día perdido.** Haz check-in al día siguiente y sigues donde lo dejaste. El día perdido no da recompensa. Si pierdes dos días seguidos, o un segundo día en la misma tarjeta, la tarjeta vuelve a empezar en el día 1.
+
+## Evento Navidad 2026
+
+El evento dura hasta el final del **31 de diciembre de 2026 (UTC)**.
+
+* **Regalo:** abre la pestaña **Premios** y toca **Reclamar** para recibir **1,225 GP** y la insignia limitada 🎄 Holiday 2026. Cada jugador puede reclamarlo una vez.
+* **Nitro más rápido:** cada carrera carga tu [medidor de Nitro](streaks.md) con **+35** por una victoria, **+30** por una derrota y **+15** por un empate.
+* **Carretera nevada:** nieva durante la carrera y hay árboles de Navidad en el horizonte.

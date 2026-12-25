@@ -8,6 +8,8 @@ Nhấn nút ngôn ngữ ở phía trên ứng dụng. GAP PULSE hỗ trợ Engli
 
 Vào tab **Hồ sơ** và nhấn biểu tượng cây bút bên cạnh tên của bạn. Biệt danh dài từ 2 đến 16 ký tự và được hiển thị cho mọi người trên bảng xếp hạng.
 
+Nếu bạn chưa chọn biệt danh, ứng dụng sẽ hỏi sau một cuộc đua. Bạn có thể giữ tên Telegram, chọn tên mới hoặc chạm **Để sau**. Hai người chơi không thể chọn cùng một biệt danh, và không được dùng tên giống đội ngũ GAP PULSE.
+
 ## Nhắc nhở từ bot
 
 Bật **Nhắc nhở từ bot** trên tab Thưởng để nhận tin nhắn từ @GapPulseBot về chuỗi điểm danh, giải Cúp và bạn bè đạt chuỗi thắng của bạn. Bot gửi tối đa hai tin nhắn mỗi ngày, theo ngôn ngữ ứng dụng của bạn. Bạn có thể tắt bất cứ lúc nào ngay tại cùng nút gạt đó.

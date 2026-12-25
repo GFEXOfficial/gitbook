@@ -8,6 +8,8 @@ Uygulamanın üst kısmındaki dil düğmesine dokun. GAP PULSE şu dillerde kul
 
 **Profil** sekmesine git ve adının yanındaki kalem simgesine dokun. Takma adlar 2 ile 16 karakter uzunluğundadır ve liderlik tablolarında herkese gösterilir.
 
+Henüz takma ad seçmediysen uygulama bir yarıştan sonra sorar. Telegram adını kullanabilir, yeni bir ad seçebilir veya **Sonra** düğmesine dokunabilirsin. İki oyuncu aynı takma adı seçemez ve GAP PULSE ekibini andıran adlara izin verilmez.
+
 ## Bot Hatırlatmaları
 
 Giriş serin, Kupa ödüllerin ve galibiyet serini yakalayan arkadaşların hakkında @GapPulseBot'tan mesaj almak için **Ödüller** sekmesindeki **Bot Hatırlatmaları** seçeneğini aç. Bot, uygulama dilinde günde en fazla iki mesaj gönderir. Aynı anahtardan istediğin zaman kapatabilirsin.

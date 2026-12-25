@@ -42,5 +42,6 @@ Desbloquea una insignia, reclámala para obtener GP de bono y equípala para mos
 | 🧰 Full Garage | Ten 5 vehículos | 2,000 GP | Victoria +0.01x |
 | 🌟 Showroom | Ten 7 vehículos | 5,000 GP | Victoria +0.015x |
 | 🏛️ Ride Museum | Ten 9 vehículos | 15,000 GP | Victoria +0.02x |
+| 🎄 Holiday 2026 | Reclama el regalo de Navidad, hasta el 31 de diciembre de 2026 | | Victoria +0.005x |
 
 Solo la insignia equipada da su ventaja. Se suma a las de tu vehículo y nunca cambia el resultado de una carrera.

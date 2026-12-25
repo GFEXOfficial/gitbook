@@ -5,6 +5,7 @@ Hiçbir şey ödemeden GP almanın pek çok yolu vardır.
 | Ödül | GP | Ne sıklıkla |
 | --- | --- | --- |
 | Hoş geldin bonusu | 1.000 | Uygulamayı ilk açtığında bir kez |
+| Noel hediyesi | 1.225 | Bir kez, 31 Aralık 2026'ya kadar. Aşağıdaki Noel 2026 etkinliği bölümüne bak |
 | Günlük Giriş | 500 ile 3.000 arası | Günde bir kez. 7 gün boyunca artar ve yüksek seviyeler daha fazla alır |
 | Reklam İzle | 250 | Günde en fazla 5 kez, 30 saniye arayla |
 | Zaferini paylaş | 300 | Günde en fazla 3 kez. Özel bir galibiyetten sonra çıkan bildirimde Paylaş düğmesine dokun. Her galibiyet bir kez sayılır |
@@ -36,3 +37,11 @@ Her giriş, seviye ödülünü (500 ile 1.500 GP arası) ve karttaki o günün b
 7. günden sonra yeni kart 1. günden başlar. En fazla 3 Kalkan taşıyabilirsin; zaten 3 Kalkanın varsa 7. gün yalnızca GP verir.
 
 **Her kartta kaçırılan bir gün affedilir.** Ertesi gün giriş yaparsan kaldığın yerden devam edersin. Kaçırılan gün için ödül verilmez. Üst üste iki gün veya aynı kartta ikinci kez gün kaçırırsan kart 1. günden yeniden başlar.
+
+## Noel 2026 etkinliği
+
+Etkinlik **31 Aralık 2026 (UTC)** gününün sonuna kadar sürer.
+
+* **Hediye:** **Ödüller** sekmesini aç ve **Hediyeyi Al** düğmesine dokun: **1.225 GP** ve sınırlı 🎄 Holiday 2026 rozeti senin olur. Her oyuncu bir kez alabilir.
+* **Daha hızlı Nitro:** her yarış [Nitro göstergeni](streaks.md) galibiyette **+35**, mağlubiyette **+30**, beraberlikte **+15** doldurur.
+* **Karlı yol:** yarış sırasında kar yağar, ufukta Noel ağaçları görünür.

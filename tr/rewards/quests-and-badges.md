@@ -42,5 +42,6 @@ Bir rozet aç, bonus GP için rozeti al, ardından liderlik tablolarında adın�
 | 🧰 Full Garage | 5 araca sahip ol | 2.000 GP | Kazanç +0.01x |
 | 🌟 Showroom | 7 araca sahip ol | 5.000 GP | Kazanç +0.015x |
 | 🏛️ Ride Museum | 9 araca sahip ol | 15.000 GP | Kazanç +0.02x |
+| 🎄 Holiday 2026 | Noel hediyesini al, 31 Aralık 2026'ya kadar | | Kazanç +0.005x |
 
 Yalnızca kuşandığın rozet avantaj verir. Aracının avantajlarına eklenir ve yarışın sonucunu asla değiştirmez.

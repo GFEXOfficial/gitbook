@@ -8,6 +8,8 @@ Tap the language button at the top of the app. GAP PULSE is available in English
 
 Go to the **Profile** tab and tap the pencil next to your name. Nicknames are 2 to 16 characters and are shown to everyone on the leaderboards.
 
+If you have not picked a nickname yet, the app asks for one after a race. Keep your Telegram name, pick a new one, or tap **Later**. Two players cannot pick the same nickname, and names that look like GAP PULSE staff are not allowed.
+
 ## Bot Reminders
 
 Turn on **Bot Reminders** on the Rewards tab to get messages from @GapPulseBot about your check-in streak, Cup prizes and friends who match your win streak. The bot sends at most two messages a day, in your app language. Turn it off at any time on the same switch.

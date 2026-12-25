@@ -8,6 +8,8 @@ Toca el botón de idioma en la parte superior de la app. GAP PULSE está disponi
 
 Ve a la pestaña **Perfil** y toca el lápiz junto a tu nombre. Los apodos tienen entre 2 y 16 caracteres y son visibles para todos en las clasificaciones.
 
+Si aún no has elegido un apodo, la app te lo pregunta después de una carrera. Puedes dejar tu nombre de Telegram, elegir otro o tocar **Más tarde**. Dos jugadores no pueden elegir el mismo apodo, y no se permiten nombres que parezcan del equipo de GAP PULSE.
+
 ## Avisos del bot
 
 Activa **Avisos del bot** en la pestaña Premios para recibir mensajes de @GapPulseBot sobre tu racha de check-in, los premios de la Copa y los amigos que igualan tu racha de victorias. El bot envía como máximo dos mensajes al día, en el idioma de tu app. Puedes desactivarlos en cualquier momento con el mismo interruptor.

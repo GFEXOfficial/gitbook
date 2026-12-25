@@ -42,5 +42,6 @@ Buka lencana, klaim untuk mendapat bonus GP, lalu pakai satu agar tampil di samp
 | 🧰 Full Garage | Miliki 5 kendaraan | 2,000 GP | Menang +0.01x |
 | 🌟 Showroom | Miliki 7 kendaraan | 5,000 GP | Menang +0.015x |
 | 🏛️ Ride Museum | Miliki 9 kendaraan | 15,000 GP | Menang +0.02x |
+| 🎄 Holiday 2026 | Klaim hadiah Natal, hingga 31 Desember 2026 | | Menang +0.005x |
 
 Hanya lencana yang kamu pakai yang memberi bonus. Bonusnya ditambahkan ke bonus kendaraanmu dan tidak pernah mengubah hasil balapan.

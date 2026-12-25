@@ -5,6 +5,7 @@ Có rất nhiều cách để nhận GP mà không tốn bất kỳ chi phí nà
 | Phần thưởng | GP | Tần suất |
 | --- | --- | --- |
 | Thưởng chào mừng | 1,000 | Một lần, khi bạn mở ứng dụng lần đầu |
+| Quà Giáng sinh | 1,225 | Một lần, đến hết ngày 31 tháng 12 năm 2026. Xem mục Sự kiện Giáng sinh 2026 bên dưới |
 | Điểm danh hằng ngày | 500 đến 3,000 | Mỗi ngày một lần. Tăng dần trong 7 ngày, và cấp càng cao nhận càng nhiều |
 | Xem quảng cáo | 250 | Tối đa 5 lần mỗi ngày, cách nhau 30 giây |
 | Chia sẻ chiến thắng | 300 | Tối đa 3 lần mỗi ngày. Sau một chiến thắng đặc biệt, chạm Chia sẻ trên thanh thông báo hiện ra. Mỗi chiến thắng chỉ được tính một lần |
@@ -36,3 +37,11 @@ Mỗi lần điểm danh nhận thưởng theo cấp (500 đến 1,500 GP) cộn
 Sau ngày 7, thẻ mới bắt đầu lại từ ngày 1. Bạn có thể giữ tối đa 3 Khiên; nếu đã có 3, ngày 7 chỉ nhận GP.
 
 **Mỗi thẻ được bỏ qua một ngày lỡ.** Điểm danh vào ngày hôm sau và bạn tiếp tục từ chỗ đang dừng. Ngày bị lỡ không có thưởng. Nếu lỡ hai ngày liên tiếp, hoặc lỡ lần thứ hai trên cùng một thẻ, thẻ sẽ bắt đầu lại từ ngày 1.
+
+## Sự kiện Giáng sinh 2026
+
+Sự kiện kéo dài đến hết ngày **31 tháng 12 năm 2026 (UTC)**.
+
+* **Quà tặng:** mở tab **Thưởng** và chạm **Nhận quà** để nhận **1,225 GP** cùng huy hiệu giới hạn 🎄 Holiday 2026. Mỗi người chơi nhận được một lần.
+* **Nitro nhanh hơn:** mỗi cuộc đua nạp [thanh Nitro](streaks.md) **+35** khi thắng, **+30** khi thua và **+15** khi hòa.
+* **Đường tuyết:** tuyết rơi trong cuộc đua, với những cây thông Noel ở phía chân trời.

@@ -5,6 +5,7 @@ Ada banyak cara untuk mendapatkan GP tanpa membayar apa pun.
 | Hadiah | GP | Seberapa sering |
 | --- | --- | --- |
 | Bonus sambutan | 1,000 | Sekali, saat pertama kali membuka aplikasi |
+| Hadiah Natal | 1,225 | Sekali, hingga 31 Desember 2026. Lihat bagian Event Natal 2026 di bawah |
 | Check-In Harian | 500 hingga 3,000 | Sekali sehari. Bertambah selama 7 hari, dan level lebih tinggi mendapat lebih banyak |
 | Tonton Iklan | 250 | Hingga 5 kali sehari, berjarak 30 detik |
 | Bagikan kemenangan | 300 | Hingga 3 kali sehari. Setelah kemenangan spesial, ketuk Bagikan di banner yang muncul. Setiap kemenangan dihitung sekali |
@@ -36,3 +37,11 @@ Setiap check-in memberi hadiah levelmu (500 hingga 1,500 GP) ditambah bonus hari
 Setelah hari ke-7, kartu baru dimulai dari hari ke-1. Kamu bisa menyimpan hingga 3 Perisai; jika sudah punya 3, hari ke-7 hanya memberi GP.
 
 **Setiap kartu memaafkan satu hari yang terlewat.** Check-in keesokan harinya dan kamu melanjutkan dari posisi terakhir. Hari yang terlewat tidak memberi hadiah. Jika terlewat dua hari berturut-turut, atau dua kali di kartu yang sama, kartu dimulai lagi dari hari ke-1.
+
+## Event Natal 2026
+
+Event berlangsung hingga akhir **31 Desember 2026 (UTC)**.
+
+* **Hadiah:** buka tab **Hadiah** lalu ketuk **Klaim Hadiah** untuk mendapat **1,225 GP** dan lencana terbatas 🎄 Holiday 2026. Setiap pemain bisa mengklaimnya sekali.
+* **Nitro lebih cepat:** setiap balapan mengisi [meteran Nitro](streaks.md) **+35** untuk menang, **+30** untuk kalah, dan **+15** untuk seri.
+* **Jalan bersalju:** salju turun selama balapan, dengan pohon Natal di cakrawala.
